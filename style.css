@@ -760,6 +760,30 @@ body.nav-open .menu-ico i:last-child{top:5px;transform:rotate(-45deg)}
 .film-wide-copy h3{font-size:clamp(1.35rem,2.1vw,1.85rem)}
 .film-wide-copy p:not(.film-no){max-width:48ch}
 
+/* ── faq ──────────────────────────────────────────────── */
+
+.qa{border-top:1px solid var(--ink)}
+.qa-item{
+  display:grid;grid-template-columns:clamp(112px,17vw,208px) minmax(0,1fr);
+  column-gap:clamp(16px,3vw,48px);row-gap:8px;
+  padding:clamp(20px,2.6vw,30px) 0;
+  border-bottom:1px solid var(--line);
+}
+.qa-item dt{
+  display:flex;gap:10px;align-items:baseline;
+  font-family:var(--koserif);font-size:clamp(15px,1.32vw,17px);font-weight:500;
+  letter-spacing:-.03em;line-height:1.55;
+}
+.qa-q{
+  flex:0 0 auto;font-family:var(--serif);font-style:italic;font-weight:400;
+  font-size:12.5px;letter-spacing:.02em;color:var(--amber);
+}
+.qa-item dd{
+  font-size:13.5px;line-height:1.9;color:var(--muted);
+  max-width:62ch;text-wrap:pretty;
+}
+.qa-item dd .inline-link{margin-top:0;display:inline-block;color:var(--ink)}
+
 /* ── together (ink) ───────────────────────────────────── */
 
 .together{
@@ -942,6 +966,8 @@ html.js .vg-col .shot:nth-child(3){transition-delay:.16s}
 
 @media (max-width:720px){
   body{font-size:16px}
+  .qa-item{grid-template-columns:1fr;row-gap:10px}
+  .qa-item dd{max-width:none}
   .hero-title{font-size:clamp(2.45rem,10.6vw,3.6rem);letter-spacing:-.05em}
   .hero-lead br.only-wide{display:none}
   .h2{font-size:clamp(1.65rem,6.4vw,2.2rem)}

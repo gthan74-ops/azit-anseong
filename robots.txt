@@ -1,0 +1,30 @@
+# 아지트 안성 · Azit Anseong — robots.txt
+# 일반 검색엔진
+
+User-agent: *
+Allow: /
+
+# AI 크롤러 (GEO) — 본문·구조화 데이터 인용 허용
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://gthan74-ops.github.io/azit-anseong/sitemap.xml
