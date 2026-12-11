@@ -1,0 +1,564 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#F7F4EC">
+<title>AI 가게 명함 — 포털 광고비 없이 AI가 먼저 보여주는 가게 정보</title>
+<meta name="description" content="홈페이지도 포털 광고비도 없이, 사장님이 30초에 적은 가게 정보를 AI 대화창·지역 포털·현장 QR이 함께 읽어 가는 소상공인 AI 홍보 플랫폼. /가게명 체험 화면과 도입 안내.">
+<link rel="canonical" href="https://gthan74-ops.github.io/azit-anseong/ai-store-card/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:site_name" content="AI 가게 명함">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://gthan74-ops.github.io/azit-anseong/ai-store-card/">
+<meta property="og:title" content="AI 가게 명함 — 포털 광고비 없이 AI가 먼저 보여주는 가게 정보">
+<meta property="og:description" content="사장님이 30초에 적은 오늘의 메뉴와 이벤트를 AI 대화창·지역 포털·테이블 QR이 같은 내용으로 읽어 갑니다. 기본 등록 무료.">
+<meta property="og:image" content="https://gthan74-ops.github.io/azit-anseong/ai-store-card/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AI 가게 명함 — 가게 정보 한 번이면, AI가 손님에게 먼저 보여줍니다">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI 가게 명함 — 포털 광고비 없이 AI가 먼저 보여주는 가게 정보">
+<meta name="twitter:description" content="사장님 30초 등록으로 GEO 웹 명함·/가게명 코드·현장 QR이 함께 만들어집니다.">
+<meta name="twitter:image" content="https://gthan74-ops.github.io/azit-anseong/ai-store-card/assets/og-image.png">
+<link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Noto+Serif+KR:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="./style.css?v=20261211">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://gthan74-ops.github.io/azit-anseong/ai-store-card/#org",
+      "name": "AI 가게 명함",
+      "url": "https://gthan74-ops.github.io/azit-anseong/ai-store-card/",
+      "email": "kthan74@naver.com",
+      "description": "홈페이지가 없는 소상공인을 위한 AI 검색 홍보 플랫폼. 가게 정보 한 번의 입력으로 GEO 웹 명함, /가게명 호출 코드, 현장 QR을 만들어 준다.",
+      "areaServed": { "@type": "AdministrativeArea", "name": "경기도 안성시" },
+      "parentOrganization": { "@type": "Organization", "name": "아지트 안성", "url": "https://gthan74-ops.github.io/azit-anseong/" },
+      "sameAs": [
+        "https://gthan74-ops.github.io/azit-anseong/",
+        "https://gthan74-ops.github.io/anmo-potal/"
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://gthan74-ops.github.io/azit-anseong/ai-store-card/#app",
+      "name": "AI 가게 명함",
+      "alternateName": "AI Store Card",
+      "applicationCategory": "BusinessApplication",
+      "applicationSubCategory": "소상공인 홍보 · GEO",
+      "operatingSystem": "Web",
+      "inLanguage": "ko",
+      "url": "https://gthan74-ops.github.io/azit-anseong/ai-store-card/",
+      "description": "사장님이 30초에 입력한 상호·영업시간·대표 메뉴·오늘의 이벤트를 GEO 웹 명함(JSON-LD, llms.txt), /가게명 호출 코드와 API·MCP, 현장 QR로 동시에 만들어 AI 대화창과 지역 포털에서 공식 정보로 노출되게 하는 소상공인 홍보 플랫폼.",
+      "publisher": { "@id": "https://gthan74-ops.github.io/azit-anseong/ai-store-card/#org" },
+      "featureList": [
+        "사장님 30초 등록",
+        "GEO 웹 명함 자동 생성 (JSON-LD, llms.txt, Q&A)",
+        "/가게명 호출 코드와 표준 API·MCP 연결",
+        "현장 테이블 QR 발급",
+        "지역 AI 포털(안모닷컴) 연계",
+        "오늘의 한 줄 실시간 수정"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW",
+        "description": "기본 가게 명함·호출 코드·QR 등록 무료. 원스톱 세팅과 월 관리는 범위에 따라 견적."
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://gthan74-ops.github.io/azit-anseong/ai-store-card/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "홈페이지가 없어도 되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네. 상호, 위치·영업시간, 대표 메뉴, 오늘의 한 줄만 입력하면 AI가 읽는 GEO 웹 명함과 /가게명 호출 코드, 현장 QR이 함께 만들어집니다. 별도 홈페이지나 쇼핑몰이 필요 없습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "아무 설정 없는 ChatGPT에서도 /가게명이 되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "연동된 AI 창에서는 /가게명을 호출 코드로 인식해 공식 데이터를 바로 불러옵니다. 아무 설정 없는 기본 ChatGPT·제미나이는 명령 코드를 인식하지 않으므로, 가게 이름으로 물었을 때 공개된 GEO 웹 명함을 검색해 인용하는 방식으로 노출됩니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "가게 정보 수정은 얼마나 걸리나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "저장과 동시에 반영됩니다. 오늘의 이벤트, 영업시간, 메뉴·가격을 카톡 보내듯 고치면 AI 응답과 웹 명함이 같은 내용으로 바뀝니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "어떤 AI와 연결할 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "MCP를 지원하는 AI(클로드 등), ChatGPT 커스텀 GPT(Actions), 지역 AI 포털(안모닷컴)에 표준 API로 연결합니다. 한 번 연결해 두면 AI가 사장님이 등록한 최신 정보를 직접 불러옵니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "비용은 어떻게 되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "기본 가게 명함과 /가게명 코드, 현장 QR 1장은 무료입니다. 네이버·구글 등록과 색인 관리를 포함한 원스톱 세팅은 1회, 오늘의 한 줄·메뉴 변경을 대신 관리하는 서비스는 월 단위이며, 가격은 매장 수와 작업 범위에 따라 견적으로 안내합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "네이버 플레이스와 함께 써도 되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네. 기존 포털 등록을 대체하는 것이 아니라, AI 검색과 지역 포털에서 사장님의 공식 정보가 먼저 읽히도록 보완합니다. 이미 있는 플레이스·블로그 정보는 그대로 두고 AI 쪽 창구를 하나 더 여는 셈입니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body id="top">
+<a class="skip" href="#main">본문으로 바로 가기</a>
+
+<header class="topbar" id="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="#top" aria-label="AI 가게 명함 홈">
+      <span class="brand-mark" aria-hidden="true">/</span>
+      <span class="brand-text">
+        <strong>AI 가게 명함</strong>
+        <em>소상공인 AI 홍보 플랫폼</em>
+      </span>
+    </a>
+    <nav class="nav" aria-label="주요 섹션">
+      <a href="#flow">작동 흐름</a>
+      <a href="#demo">체험하기</a>
+      <a href="#adopt">도입 안내</a>
+      <a class="nav-cta" href="#demo">직접 체험하기</a>
+    </nav>
+    <a class="nav-mini" href="#demo">체험하기</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ══ HERO ══════════════════════════════════════════ -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-in">
+      <div class="hero-copy">
+        <p class="eyebrow"><span>소상공인 AI 홍보 플랫폼</span><i>/</i><span>GEO</span><i>/</i><span>/가게명</span><i>/</i><span>QR</span></p>
+        <h1 id="hero-title">가게 정보 한 번이면,<br>AI가 손님에게<br class="br-wide"> 먼저 보여줍니다.</h1>
+        <p class="lede">홈페이지도, 포털 광고비도 없이. 사장님이 30초에 적은 오늘의 메뉴와 이벤트를 AI 대화창과 지역 포털, 테이블 QR이 같은 내용으로 읽어 갑니다.</p>
+        <div class="cta-row">
+          <a class="btn btn-solid" href="#demo">직접 체험하기</a>
+          <a class="btn btn-line" href="#flow">구조 보기</a>
+        </div>
+        <p class="hero-meta">기본 가게 명함 등록 무료 · 안성·공도 시범 운영</p>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="hv-note">손님의 AI 창에 뜨는 화면</div>
+        <article class="hcard">
+          <div class="hcard-top">
+            <span class="code-chip">/공도곱창</span>
+            <span class="seal"><b>공식</b><b>등록</b></span>
+          </div>
+          <h2 class="hcard-name">공도 참숯곱창</h2>
+          <p class="hcard-line">16:00–24:00 · 매주 월 휴무<br>경기 안성시 공도읍 만정리</p>
+          <div class="hcard-menu">
+            <div class="menu-row"><span>한우소곱창</span><i></i><b>22,000</b></div>
+            <div class="menu-row"><span>야채곱창</span><i></i><b>13,000</b></div>
+          </div>
+          <p class="hcard-promo">오늘 오후 5시~7시, 소주·음료 1병 서비스</p>
+          <div class="hcard-foot"><span>GET /v1/stores/공도곱창</span><span>200 OK · 0.2s</span></div>
+        </article>
+        <div class="hv-tail">사장님이 저장한 그대로, 광고비 없이</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ PROBLEM ═══════════════════════════════════════ -->
+  <section class="band problem" aria-labelledby="problem-title">
+    <div class="band-in">
+      <p class="sec-label"><b>01</b> 왜 필요한가</p>
+      <h2 id="problem-title" class="statement">
+        손님은 이제 검색창 대신 AI에게 묻습니다.<br>
+        그런데 AI가 답하는 정보는 <em>포털에 올라간, 광고비를 낸 가게의 오래된 글</em>입니다.<br>
+        홈페이지가 없는 동네 가게는 그 대화에서 빠집니다.
+      </h2>
+      <p class="statement-turn">AI 가게 명함은 그 자리에 사장님의 공식 정보를 세웁니다.</p>
+    </div>
+  </section>
+
+  <!-- ══ STRENGTHS ═════════════════════════════════════ -->
+  <section class="sec strengths" aria-labelledby="strength-title">
+    <div class="sec-head">
+      <p class="sec-label"><b>02</b> 강점</p>
+      <div>
+        <h2 id="strength-title" class="h2">광고비 대신,<br>공식 정보로 노출됩니다.</h2>
+        <p class="sec-lede">포털 안에서 순위를 사는 대신, AI가 읽기 좋은 형태로 가게 정보를 공개합니다.</p>
+      </div>
+    </div>
+    <ol class="strength-grid">
+      <li class="strength reveal">
+        <span class="s-num">01</span>
+        <h3>광고비 0원</h3>
+        <p>클릭 단가를 올려 싸우지 않습니다. 사장님이 등록한 공식 정보와 지역 매칭만으로 AI 답변과 지역 포털에 오릅니다.</p>
+      </li>
+      <li class="strength reveal">
+        <span class="s-num">02</span>
+        <h3>30초 실시간 수정</h3>
+        <p>오늘 재료가 떨어졌거나 비가 와서 서비스를 바꿨다면, 카톡 보내듯 한 줄만 고치세요. AI 응답이 바로 바뀝니다.</p>
+      </li>
+      <li class="strength reveal">
+        <span class="s-num">03</span>
+        <h3>AI · 웹 · QR 동시</h3>
+        <p>한 번 입력하면 AI가 읽는 GEO 웹 명함, <span class="nowrap">/가게명</span> 호출 코드, 테이블 QR이 함께 만들어집니다.</p>
+      </li>
+    </ol>
+  </section>
+
+  <!-- ══ FLOW ══════════════════════════════════════════ -->
+  <section class="sec flow" id="flow" aria-labelledby="flow-title">
+    <div class="sec-head">
+      <p class="sec-label"><b>03</b> 작동 흐름</p>
+      <div>
+        <h2 id="flow-title" class="h2">등록에서 응답까지, 네 단계</h2>
+        <p class="sec-lede">사장님은 한 번 적고, 플랫폼이 AI가 읽는 형태로 바꿔 세 곳에 내보냅니다.</p>
+      </div>
+    </div>
+
+    <ol class="steps">
+      <li class="step reveal">
+        <div class="step-top"><span class="step-num">STEP 01</span><span class="step-dot" aria-hidden="true"></span></div>
+        <h3>사장님 30초 등록</h3>
+        <p>상호, 위치·영업시간, 대표 메뉴, 오늘의 한 줄만 적습니다. 블로그 체험단도, 광고 세팅도 없습니다.</p>
+        <code class="micro">입력 → { code: '/공도곱창', promo: '오늘 음료 1병 서비스' }</code>
+      </li>
+      <li class="step reveal">
+        <div class="step-top"><span class="step-num">STEP 02</span><span class="step-dot" aria-hidden="true"></span></div>
+        <h3>코드·API·GEO 자동 생성</h3>
+        <p><span class="nowrap">/가게명</span> 주소와 함께 AI 크롤러가 읽는 구조화 데이터, llms.txt, 테이블 QR이 만들어집니다.</p>
+        <code class="micro">GET /v1/stores/공도곱창 → 200 OK</code>
+      </li>
+      <li class="step reveal">
+        <div class="step-top"><span class="step-num">STEP 03</span><span class="step-dot" aria-hidden="true"></span></div>
+        <h3>손님이 AI에 호출</h3>
+        <p>연동된 AI 창에서는 <span class="nowrap">/공도곱창</span>, 일반 AI에서는 “공도곱창 오늘 영업해?”처럼 묻습니다.</p>
+        <code class="micro">tool_call fetch_store_promo</code>
+      </li>
+      <li class="step reveal">
+        <div class="step-top"><span class="step-num">STEP 04</span><span class="step-dot" aria-hidden="true"></span></div>
+        <h3>공식 카드 응답</h3>
+        <p>사장님이 방금 저장한 메뉴와 혜택이 그대로 뜹니다. 블로그 추측이 아니라 공식 데이터입니다.</p>
+        <code class="micro">[공식 등록] 공도 참숯곱창 · 오늘 이벤트 적용</code>
+      </li>
+    </ol>
+  </section>
+
+  <!-- ══ DEMO ══════════════════════════════════════════ -->
+  <section class="demo" id="demo" aria-labelledby="demo-title">
+    <div class="demo-in">
+      <div class="demo-head">
+        <p class="sec-label light"><b>04</b> 체험</p>
+        <h2 id="demo-title" class="h2 light">직접 고쳐 보세요</h2>
+        <p class="demo-lede">왼쪽에서 입력하면 오른쪽 손님 AI 화면이 바로 바뀝니다. 예시 가게로 시작해 값을 고쳐 보세요.</p>
+      </div>
+
+      <div class="demo-grid">
+        <!-- 사장님 등록판 -->
+        <div class="console">
+          <div class="console-bar">
+            <span class="mono">사장님 등록판</span>
+            <span class="save" id="saveState" aria-live="polite">저장됨</span>
+          </div>
+
+          <div class="presets" role="group" aria-label="예시 가게">
+            <button type="button" class="chip is-on" data-preset="gopchang">/공도곱창</button>
+            <button type="button" class="chip" data-preset="salt">/황금배소금</button>
+            <button type="button" class="chip" data-preset="post">/공도우체국</button>
+          </div>
+
+          <form class="fields" id="storeForm" autocomplete="off">
+            <label class="field">
+              <span>호출 코드</span>
+              <input id="fCode" name="code" type="text" value="/공도곱창" spellcheck="false">
+            </label>
+            <label class="field">
+              <span>상호명</span>
+              <input id="fName" name="name" type="text" value="공도 참숯곱창">
+            </label>
+            <label class="field">
+              <span>오늘의 홍보 · 이벤트</span>
+              <input id="fPromo" name="promo" type="text" value="오늘 오후 5시~7시, 소주·음료 1병 서비스">
+            </label>
+            <label class="field">
+              <span>대표 메뉴 · 가격</span>
+              <input id="fMenu" name="menu" type="text" value="한우소곱창 22,000원 · 야채곱창 13,000원">
+            </label>
+            <label class="field">
+              <span>영업시간 · 위치</span>
+              <input id="fHours" name="hours" type="text" value="16:00~24:00 (매주 월 휴무) · 공도읍 만정리">
+            </label>
+            <button type="submit" class="ask">저장하고 AI에게 물어보기</button>
+          </form>
+          <p class="console-note">체험 화면의 가게 정보는 예시입니다. 실제 카드에는 사장님이 등록한 내용만 표시됩니다.</p>
+        </div>
+
+        <!-- 손님 AI 화면 -->
+        <div class="aiwin">
+          <div class="aiwin-bar">
+            <span class="mono">손님의 AI 창</span>
+            <span class="live"><i aria-hidden="true"></i>실시간 응답</span>
+          </div>
+          <div class="thread" id="thread" aria-live="polite">
+            <div class="bubble" id="askBubble">/공도곱창</div>
+            <article class="scard" id="storeCard"></article>
+            <p class="api" id="apiLine">GET /v1/stores/공도곱창 → 200 OK</p>
+          </div>
+          <div class="aiwin-foot">
+            <span class="mono">연결</span>
+            <span>안모닷컴 AI · ChatGPT 커스텀 GPT · MCP 지원 AI</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ COMPARE ═══════════════════════════════════════ -->
+  <section class="sec compare" aria-labelledby="compare-title">
+    <div class="sec-head">
+      <p class="sec-label"><b>05</b> 비교</p>
+      <div>
+        <h2 id="compare-title" class="h2">기존 포털 홍보와 무엇이 다른가</h2>
+        <p class="sec-lede">기존 등록을 없애는 것이 아니라, AI 쪽에 사장님 정보로 통하는 창구를 하나 더 여는 것입니다.</p>
+      </div>
+    </div>
+    <div class="table-wrap">
+      <table class="compare-table">
+        <caption class="sr-only">기존 포털 홍보와 AI 가게 명함의 비교</caption>
+        <colgroup><col class="c1"><col><col class="c3"></colgroup>
+        <thead>
+          <tr>
+            <th scope="col">구분</th>
+            <th scope="col">기존 포털 홍보</th>
+            <th scope="col" class="pick">AI 가게 명함</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">노출 기준</th>
+            <td>클릭당 광고비, 체험단 경쟁</td>
+            <td class="pick">사장님 공식 등록 정보와 지역 매칭</td>
+          </tr>
+          <tr>
+            <th scope="row">정보의 주인</th>
+            <td>블로그·리뷰에 흩어진 정보, 오래된 글</td>
+            <td class="pick">사장님이 직접 올리고 고친 최신 정보</td>
+          </tr>
+          <tr>
+            <th scope="row">수정 반영</th>
+            <td>재등록, 검토, 며칠에서 몇 주</td>
+            <td class="pick">저장 즉시 AI 응답·웹 명함에 반영</td>
+          </tr>
+          <tr>
+            <th scope="row">연결 창구</th>
+            <td>포털 안에서만 검색</td>
+            <td class="pick">AI 대화창 · 지역 포털 · 웹 · QR 동시</td>
+          </tr>
+          <tr>
+            <th scope="row">비용 구조</th>
+            <td>노출될수록 늘어나는 광고비</td>
+            <td class="pick">기본 등록 무료, 관리가 필요할 때만 유료</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ══ CONNECT ═══════════════════════════════════════ -->
+  <section class="sec connect" aria-labelledby="connect-title">
+    <div class="sec-head">
+      <p class="sec-label"><b>06</b> 연결 구조</p>
+      <div>
+        <h2 id="connect-title" class="h2">하나의 입력, 세 개의 창구</h2>
+        <p class="sec-lede">같은 가게 정보가 손님이 묻는 자리마다 다른 모습으로 도착합니다.</p>
+      </div>
+    </div>
+
+    <p class="fan-node"><span class="mono">가게 정보 1건</span><span>사장님이 방금 저장한 내용</span></p>
+
+    <div class="fan">
+      <article class="fan-item reveal">
+        <p class="fan-tag">지역 AI 포털</p>
+        <h3>안모닷컴</h3>
+        <p>안성 소식·생활 정보와 함께 묶여 지역 검색에서 노출됩니다. 동네 가게가 지역 정보로 함께 읽힙니다.</p>
+        <a class="text-link" href="https://gthan74-ops.github.io/anmo-potal/" target="_blank" rel="noopener">안모닷컴 열기 <span aria-hidden="true">↗</span></a>
+      </article>
+      <article class="fan-item reveal">
+        <p class="fan-tag">AI 대화창</p>
+        <h3>ChatGPT · MCP</h3>
+        <p>표준 API와 MCP로 연결해 두면, 손님이 AI 창에서 <span class="nowrap">/가게명</span>을 부르는 순간 공식 정보를 바로 불러옵니다.</p>
+        <p class="fan-micro mono">커스텀 GPT(Actions) · MCP 지원 AI</p>
+      </article>
+      <article class="fan-item reveal">
+        <p class="fan-tag">웹 명함</p>
+        <h3>GEO + QR</h3>
+        <p>AI 크롤러가 읽는 구조화 데이터(JSON-LD)와 llms.txt를 갖춘 공개 페이지. 테이블 QR은 설치 없이 웹으로 열립니다.</p>
+        <a class="text-link" href="./llms.txt" target="_blank" rel="noopener">llms.txt 보기 <span aria-hidden="true">↗</span></a>
+      </article>
+    </div>
+  </section>
+
+  <!-- ══ ADOPT ═════════════════════════════════════════ -->
+  <section class="sec adopt" id="adopt" aria-labelledby="adopt-title">
+    <div class="sec-head">
+      <p class="sec-label"><b>07</b> 도입 안내</p>
+      <div>
+        <h2 id="adopt-title" class="h2">기본은 무료,<br>관리가 필요할 때만 유료</h2>
+        <p class="sec-lede">사장님이 직접 고치는 가게는 무료로 시작합니다. 대신 관리가 필요한 가게는 원스톱으로 맡깁니다.</p>
+      </div>
+    </div>
+
+    <ul class="tiers">
+      <li class="tier reveal">
+        <h3>기본 가게 명함</h3>
+        <span class="leader" aria-hidden="true"></span>
+        <span class="tier-price">무료</span>
+        <p>GEO 웹 명함, <span class="nowrap">/가게명</span> 호출 코드, 현장 QR 1장, 오늘의 한 줄 수정.</p>
+      </li>
+      <li class="tier reveal">
+        <h3>원스톱 세팅</h3>
+        <span class="leader" aria-hidden="true"></span>
+        <span class="tier-price">1회</span>
+        <p>명함 제작에 더해 네이버·구글 등록과 색인 관리, 테이블용 QR 제작까지 한 번에.</p>
+      </li>
+      <li class="tier reveal">
+        <h3>월 관리</h3>
+        <span class="leader" aria-hidden="true"></span>
+        <span class="tier-price">월</span>
+        <p>카톡·문자로 보낸 오늘의 이벤트, 메뉴·가격, 영업시간 변경을 대신 반영하고 지역 포털 노출을 관리합니다.</p>
+      </li>
+    </ul>
+    <p class="price-note">세팅과 월 관리 가격은 매장 수와 작업 범위에 따라 견적으로 안내합니다. 기본 등록은 계속 무료입니다.</p>
+
+    <div class="who">
+      <p class="sec-label"><b>08</b> 이런 가게에 맞습니다</p>
+      <ul>
+        <li class="reveal">
+          <span class="who-num">01</span>
+          <div><h3>동네 음식점 · 카페 · 미용실</h3>
+          <p>별도 홈페이지 없이 오늘의 메뉴, 마감 할인, 임시 휴무를 30초 만에 알리고 싶은 사장님.</p></div>
+        </li>
+        <li class="reveal">
+          <span class="who-num">02</span>
+          <div><h3>지역 특산품 · 로컬 브랜드</h3>
+          <p>원재료와 만드는 방식, 브랜드 이야기를 AI 검색 결과에 정확하게 심고 싶은 생산자.</p></div>
+        </li>
+        <li class="reveal">
+          <span class="who-num">03</span>
+          <div><h3>지자체 · 상권 지원기관</h3>
+          <p>관내 소상공인의 AI 검색 전환을 적은 비용으로 한 번에 지원하려는 곳.</p></div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ══ CONTACT ═══════════════════════════════════════ -->
+  <section class="cta-band" aria-labelledby="cta-title">
+    <div class="cta-in">
+      <div class="cta-copy">
+        <p class="sec-label light"><b>09</b> 시범 도입</p>
+        <h2 id="cta-title">안성·공도에서<br>가게 명함 다섯 곳부터.</h2>
+        <p>상호, 위치, 영업시간, 오늘의 한 줄만 주시면 됩니다. 나머지는 저희가 만들어 붙입니다.</p>
+      </div>
+      <div class="cta-act">
+        <a class="btn btn-solid light" href="mailto:kthan74@naver.com?subject=%5BAI%20%EA%B0%80%EA%B2%8C%20%EB%AA%85%ED%95%A8%5D%20%EC%8B%9C%EB%B2%94%20%EB%8F%84%EC%9E%85%20%EB%AC%B8%EC%9D%98">도입 문의하기</a>
+        <a class="btn btn-ghost" href="https://gthan74-ops.github.io/azit-anseong/" target="_blank" rel="noopener">1호 시범 브랜드 아지트 안성 ↗</a>
+        <p class="cta-mail mono">kthan74@naver.com</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ FAQ ═══════════════════════════════════════════ -->
+  <section class="sec faq" aria-labelledby="faq-title">
+    <div class="sec-head">
+      <p class="sec-label"><b>10</b> 자주 묻는 질문</p>
+      <div><h2 id="faq-title" class="h2">궁금한 것들</h2></div>
+    </div>
+    <div class="faq-list">
+      <details>
+        <summary>홈페이지가 없어도 되나요?</summary>
+        <p>네. 상호, 위치·영업시간, 대표 메뉴, 오늘의 한 줄만 입력하면 AI가 읽는 GEO 웹 명함과 <span class="nowrap">/가게명</span> 코드, 현장 QR이 함께 만들어집니다. 별도 홈페이지나 쇼핑몰이 필요 없습니다.</p>
+      </details>
+      <details>
+        <summary>아무 설정 없는 ChatGPT에서도 /가게명이 되나요?</summary>
+        <p>연동된 AI 창에서는 <span class="nowrap">/가게명</span>을 호출 코드로 인식해 공식 데이터를 바로 불러옵니다. 아무 설정 없는 기본 ChatGPT·제미나이는 명령 코드를 인식하지 않으므로, 가게 이름으로 물었을 때 공개된 GEO 웹 명함을 검색해 인용하는 방식으로 노출됩니다.</p>
+      </details>
+      <details>
+        <summary>가게 정보 수정은 얼마나 걸리나요?</summary>
+        <p>저장과 동시에 반영됩니다. 오늘의 이벤트, 영업시간, 메뉴·가격을 카톡 보내듯 고치면 AI 응답과 웹 명함이 같은 내용으로 바뀝니다.</p>
+      </details>
+      <details>
+        <summary>어떤 AI와 연결할 수 있나요?</summary>
+        <p>MCP를 지원하는 AI(클로드 등), ChatGPT 커스텀 GPT(Actions), 지역 AI 포털(안모닷컴)에 표준 API로 연결합니다. 한 번 연결해 두면 AI가 사장님이 등록한 최신 정보를 직접 불러옵니다.</p>
+      </details>
+      <details>
+        <summary>비용은 어떻게 되나요?</summary>
+        <p>기본 가게 명함과 <span class="nowrap">/가게명</span> 코드, 현장 QR 1장은 무료입니다. 원스톱 세팅은 1회, 오늘의 한 줄·메뉴 변경을 대신 관리하는 서비스는 월 단위이며, 가격은 매장 수와 작업 범위에 따라 견적으로 안내합니다.</p>
+      </details>
+      <details>
+        <summary>네이버 플레이스와 함께 써도 되나요?</summary>
+        <p>네. 기존 포털 등록을 대체하는 것이 아니라, AI 검색과 지역 포털에서 사장님의 공식 정보가 먼저 읽히도록 보완합니다. 이미 있는 플레이스·블로그 정보는 그대로 두고 AI 쪽 창구를 하나 더 여는 셈입니다.</p>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <div class="foot-brand">
+      <span class="brand-mark seal-mark" aria-hidden="true">/</span>
+      <div>
+        <strong>AI 가게 명함</strong>
+        <p>홈페이지 없는 소상공인을 위한 AI 홍보 플랫폼.<br>안성에서 시작한 시범 운영입니다.</p>
+      </div>
+    </div>
+    <nav class="foot-links" aria-label="관련 사이트">
+      <div>
+        <p class="foot-h">시범 1호 브랜드</p>
+        <a href="https://gthan74-ops.github.io/azit-anseong/" target="_blank" rel="noopener">아지트 안성</a>
+      </div>
+      <div>
+        <p class="foot-h">지역 AI 포털</p>
+        <a href="https://gthan74-ops.github.io/anmo-potal/" target="_blank" rel="noopener">안모닷컴</a>
+      </div>
+      <div>
+        <p class="foot-h">문의</p>
+        <a href="mailto:kthan74@naver.com">kthan74@naver.com</a>
+      </div>
+    </nav>
+  </div>
+  <div class="foot-base">
+    <span>© 2026 AI 가게 명함</span>
+    <span class="mono">GEO · API · MCP · QR</span>
+  </div>
+</footer>
+
+<script src="./app.js?v=20261211" defer></script>
+</body>
+</html>
