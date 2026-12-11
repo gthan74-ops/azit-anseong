@@ -178,7 +178,7 @@ section[id],div[id]{scroll-margin-top:80px}
   font-family:var(--serif);font-weight:400;
   font-size:clamp(36px,5.1vw,68px);line-height:1.1;letter-spacing:-.035em;
 }
-.hero h1 .br-wide{display:none}
+.hero h1 .br-wide{display:inline}
 .lede{margin-top:26px;font-size:clamp(15px,1.4vw,17px);color:var(--muted);max-width:34em;line-height:1.75}
 .cta-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:32px}
 .hero-meta{
@@ -244,7 +244,6 @@ section[id],div[id]{scroll-margin-top:80px}
 @media (max-width:900px){
   .hero-in{grid-template-columns:1fr;gap:44px}
   .hero-visual{max-width:460px}
-  .hero h1 .br-wide{display:inline}
 }
 
 /* ── problem band ─────────────────────────────────────── */
