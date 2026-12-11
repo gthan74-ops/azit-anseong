@@ -491,6 +491,33 @@ section[id],div[id]{scroll-margin-top:80px}
 .compare-table thead th.pick{color:var(--seal);background:var(--seal-soft)}
 .compare-table tbody tr:last-child td,.compare-table tbody tr:last-child th{border-bottom:1px solid var(--ink)}
 
+/* mobile: each row becomes its own block, the AI column stays visible */
+@media (max-width:700px){
+  .table-wrap{overflow:visible}
+  .compare-table{min-width:0;border-top:1px solid var(--ink);font-size:13.5px}
+  .compare-table colgroup,.compare-table thead{display:none}
+  .compare-table,.compare-table tbody,.compare-table tr,.compare-table th,.compare-table td{display:block;width:auto}
+  .compare-table tr{padding:16px 0;border-bottom:1px solid var(--line-soft)}
+  .compare-table tbody tr:last-child th{border-bottom:0}
+  .compare-table tbody th{
+    padding:0 0 10px;border:0;font-size:10.5px;font-weight:600;
+    letter-spacing:.16em;text-transform:uppercase;color:var(--ink);
+  }
+  .compare-table tbody td{
+    padding:0;border:0;color:var(--muted);line-height:1.6;
+  }
+  .compare-table tbody td::before{
+    content:attr(data-label);display:block;margin-bottom:3px;
+    font-size:9.5px;letter-spacing:.12em;color:rgba(23,21,15,.45);text-transform:uppercase;
+  }
+  .compare-table tbody td.pick{
+    margin-top:10px;padding:10px 12px;color:var(--ink);font-weight:500;
+    background:var(--seal-soft);border-left:2px solid var(--seal);border-right:0;
+  }
+  .compare-table tbody td.pick::before{color:var(--seal)}
+  .compare-table tbody tr:last-child td.pick{border-bottom:0}
+}
+
 /* ── connect ──────────────────────────────────────────── */
 
 .fan-node{
