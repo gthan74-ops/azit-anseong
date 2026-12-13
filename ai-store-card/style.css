@@ -1209,3 +1209,458 @@ details p {
   }
   .flow li { grid-template-columns: 30px minmax(0, 1fr); }
 }
+
+/* ═════════════════════════════════════════════════════
+   2026.12 — 사진 · UI 목업 · 도식
+   발표 자료가 아니라 홍보 홈페이지처럼 보이도록 붙인 층.
+   ═════════════════════════════════════════════════════ */
+
+.cap-n {
+  flex: none;
+  font-family: var(--mono);
+  font-size: 0.66rem;
+  letter-spacing: 0.14em;
+  color: var(--accent);
+}
+
+/* ── 히어로 사진 ───────────────────────────────────── */
+.hero-media { display: flex; flex-direction: column; gap: clamp(22px, 3vw, 32px); min-width: 0; }
+
+.hero-fig { margin: 0; }
+.hero-fig img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 5 / 4;
+  object-fit: cover;
+  object-position: 50% 56%;
+  background: var(--wash);
+}
+.hero-fig figcaption,
+.cases-fig figcaption {
+  display: flex;
+  gap: 10px;
+  align-items: baseline;
+  margin-top: 12px;
+  font-size: 0.79rem;
+  line-height: 1.62;
+  color: var(--muted);
+}
+
+/* 히어로 사실 목록: 세 칸 */
+.facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 14px 20px;
+  margin: 36px 0 0;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+}
+.facts > div {
+  display: block;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+}
+.facts dt {
+  margin-bottom: 5px;
+  font-family: var(--mono);
+  font-size: 0.66rem;
+  letter-spacing: 0.13em;
+  line-height: 1.6;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.facts dd { margin: 0; font-size: 0.9rem; line-height: 1.6; color: var(--ink-2); }
+
+/* ── 스마트폰 비교 목업 ────────────────────────────── */
+.switch {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(14px, 3.2vw, 52px);
+  margin: clamp(34px, 4.2vw, 54px) 0 clamp(42px, 5vw, 70px);
+  align-items: start;
+}
+.switch-col {
+  margin: 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+.switch-cap {
+  margin: 0;
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  font-size: 0.8rem;
+  color: var(--muted);
+  text-align: center;
+}
+.switch-cap b {
+  font-family: var(--mono);
+  font-size: 0.66rem;
+  letter-spacing: 0.14em;
+  color: var(--muted);
+}
+.switch-col.now .switch-cap { color: var(--ink); }
+.switch-col.now .switch-cap b { color: var(--accent); }
+.switch-note {
+  margin: 0;
+  max-width: 24em;
+  font-size: 0.78rem;
+  line-height: 1.62;
+  color: var(--muted);
+  text-align: center;
+}
+
+.phone {
+  width: 100%;
+  max-width: 272px;
+  padding: 6px;
+  border: 1px solid #141413;
+  border-radius: 30px;
+  background: #141413;
+  color: #141413;
+  font-size: 10px;
+  line-height: 1.55;
+  letter-spacing: -0.01em;
+  box-shadow: 0 40px 64px -48px rgba(20, 20, 19, 0.8);
+}
+.phone-screen {
+  display: flex;
+  flex-direction: column;
+  aspect-ratio: 9 / 16.6;
+  overflow: hidden;
+  border-radius: 24px;
+  background: #ffffff;
+}
+
+.p-status {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 13px 4px;
+  font-size: 8px;
+  color: #8b877e;
+}
+
+.p-search {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 2px 8px 9px;
+  padding: 5px 9px;
+  border: 1px solid #d9d6ce;
+  border-radius: 999px;
+  background: #fbfaf8;
+  font-size: 9px;
+  color: #3c3a34;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.p-glass {
+  position: relative;
+  flex: none;
+  width: 7px;
+  height: 7px;
+  border: 1.4px solid #9a968c;
+  border-radius: 50%;
+}
+.p-glass::after {
+  content: "";
+  position: absolute;
+  right: -3px;
+  bottom: -2px;
+  width: 4px;
+  height: 1.2px;
+  border-radius: 2px;
+  background: #9a968c;
+  transform: rotate(45deg);
+}
+.p-scroll {
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+  padding-bottom: 8px;
+  opacity: 0.66;
+  filter: blur(0.25px);
+}
+.p-ad-tag {
+  margin: 5px 10px;
+  font-size: 7.4px;
+  letter-spacing: 0.06em;
+  color: #a9a49a;
+}
+.p-ad {
+  display: grid;
+  gap: 1px;
+  margin: 0 8px 5px;
+  padding: 5px 7px;
+  border-radius: 2px;
+  background: #f6ece9;
+}
+.p-ad b { font-size: 8.8px; font-weight: 600; color: #8a3a2e; }
+.p-ad span { font-size: 7.6px; color: #ad7c73; }
+.p-row { padding: 5px 10px; border-bottom: 1px solid #f1efe9; }
+.p-row-t {
+  margin: 0;
+  font-size: 8.9px;
+  color: #4a4741;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.p-row-u {
+  margin: 0;
+  font-size: 7.2px;
+  color: #b0aba1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.p-head {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px 7px;
+  border-bottom: 1px solid #f1efe9;
+  font-size: 8.6px;
+  font-weight: 600;
+  color: #3c3a34;
+}
+.p-dot { flex: none; width: 5px; height: 5px; border-radius: 50%; background: #9f2b20; }
+.p-thread {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding: 10px 10px 6px;
+  overflow: hidden;
+}
+.p-q {
+  align-self: flex-end;
+  max-width: 92%;
+  margin: 0;
+  padding: 6px 9px;
+  border-radius: 11px 11px 2px 11px;
+  background: #f3f1ea;
+  font-size: 9px;
+  line-height: 1.55;
+  color: #141413;
+}
+.p-a { margin: 0; font-size: 9px; line-height: 1.66; color: #3c3a34; }
+.p-card {
+  display: grid;
+  gap: 3px;
+  padding: 7px 8px;
+  border: 1px solid #e6e4de;
+  border-left: 2px solid #9f2b20;
+  border-radius: 2px;
+  background: #ffffff;
+}
+.p-card-n { margin: 0; font-size: 9.8px; font-weight: 700; color: #141413; }
+.p-card-m {
+  margin: 0;
+  display: flex;
+  justify-content: space-between;
+  gap: 6px;
+  font-size: 8px;
+  color: #6b6760;
+}
+.p-card-r { margin: 0; font-size: 8px; color: #9f2b20; }
+.p-src {
+  margin: 0;
+  padding: 7px 10px;
+  border-top: 1px solid #f1efe9;
+  font-family: var(--mono);
+  font-size: 7.2px;
+  color: #b0aba1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* ── GEO 구조 도식 (SVG) ───────────────────────────── */
+.sv-fig {
+  margin: clamp(32px, 4vw, 46px) 0 0;
+  padding: clamp(18px, 2.8vw, 34px);
+  border: 1px solid var(--line);
+  background: var(--paper);
+}
+.sv-fig figcaption {
+  margin-top: 16px;
+  font-size: 0.79rem;
+  line-height: 1.6;
+  color: var(--muted);
+  text-align: center;
+}
+.geosvg { display: block; width: 100%; height: auto; }
+.geosvg-tall { display: none; max-width: 470px; margin: 0 auto; }
+.geosvg text { font-family: var(--sans); }
+
+.sv-box, .sv-chip { fill: var(--paper); stroke: var(--line); stroke-width: 1; }
+.sv-hub { fill: var(--wash); stroke: var(--ink); stroke-width: 1; }
+.sv-flow { fill: none; stroke: var(--accent); stroke-width: 1.4; stroke-linecap: round; }
+.sv-ah { fill: var(--accent); }
+.sv-label {
+  fill: var(--accent);
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+.sv-h { fill: var(--ink); font-size: 25px; font-weight: 600; letter-spacing: -0.03em; }
+.sv-hubname { fill: var(--ink); font-size: 23px; font-weight: 600; letter-spacing: -0.03em; }
+.sv-p { fill: var(--muted); font-size: 13.5px; }
+.sv-mono { fill: var(--accent); font-family: var(--mono); font-size: 12.5px; }
+.sv-chipname { fill: var(--ink); font-size: 15px; font-weight: 600; }
+.sv-chipsub { fill: var(--muted); font-size: 11.5px; }
+
+@media (max-width: 720px) {
+  .geosvg-wide { display: none; }
+  .geosvg-tall { display: block; }
+  .sv-fig { padding: 16px 14px; }
+}
+
+/* ── 동네 가게와 AI의 연결 ─────────────────────────── */
+.field-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+  gap: clamp(28px, 5vw, 76px);
+  align-items: start;
+}
+.field-fig { margin: 0; }
+.field-fig img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: 50% 28%;
+  background: var(--wash);
+}
+.field-fig figcaption {
+  display: flex;
+  gap: 10px;
+  align-items: baseline;
+  margin-top: 12px;
+  font-size: 0.79rem;
+  line-height: 1.62;
+  color: var(--muted);
+}
+.field-fig figcaption b,
+.cases-fig figcaption b { color: var(--ink); font-weight: 600; }
+
+.field-text { min-width: 0; }
+.field-quote {
+  margin: 0 0 clamp(22px, 3vw, 30px);
+  padding-left: 20px;
+  border-left: 2px solid var(--accent);
+  font-family: var(--serif);
+  font-size: clamp(1.22rem, 2.1vw, 1.56rem);
+  line-height: 1.62;
+  letter-spacing: -0.022em;
+  color: var(--ink);
+}
+.field-text > p { max-width: 36em; color: var(--ink-2); }
+.field-list {
+  list-style: none;
+  margin: 28px 0 0;
+  padding: 0;
+  border-top: 1px solid var(--line);
+}
+.field-list li {
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 0.95rem;
+  line-height: 1.65;
+  color: var(--ink-2);
+  word-break: keep-all;
+}
+.field-list b { color: var(--ink); font-weight: 600; }
+
+/* ── 시범 사례 머리 (사진 + 글) ────────────────────── */
+.cases-top {
+  display: grid;
+  grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.88fr);
+  gap: clamp(28px, 4.6vw, 66px);
+  align-items: end;
+  margin-bottom: clamp(40px, 5vw, 64px);
+}
+.cases-top .sec-head { margin-bottom: 0; }
+.cases-fig { margin: 0; }
+.cases-fig img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 5 / 4;
+  object-fit: cover;
+  object-position: 50% 52%;
+  background: var(--wash);
+}
+
+@media (max-width: 860px) {
+  .field-grid { grid-template-columns: minmax(0, 1fr); gap: 34px; }
+  .field-fig img { aspect-ratio: 4 / 3; object-position: 50% 24%; }
+  .cases-top { grid-template-columns: minmax(0, 1fr); align-items: start; gap: 30px; }
+  .cases-fig img { aspect-ratio: 16 / 9; object-position: 50% 52%; }
+}
+
+@media (max-width: 640px) {
+  .switch { gap: 12px; }
+  .switch-note { font-size: 0.74rem; }
+  .phone { border-radius: 24px; padding: 5px; }
+  .phone-screen { border-radius: 20px; aspect-ratio: 9 / 17.4; }
+  .hero-fig img { aspect-ratio: 4 / 3; }
+}
+
+/* ── 목업 보정 ────────────────────────────────────── */
+.p-chips { display: flex; gap: 5px; }
+.p-chips span {
+  flex: 1;
+  padding: 4px 0;
+  border: 1px solid #e6e4de;
+  border-radius: 2px;
+  background: #ffffff;
+  font-size: 8px;
+  color: #3c3a34;
+  text-align: center;
+}
+.p-input {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 0 8px 8px;
+  padding: 6px 7px 6px 10px;
+  border: 1px solid #d9d6ce;
+  border-radius: 999px;
+  background: #fbfaf8;
+  font-size: 8.2px;
+  color: #a9a49a;
+}
+.p-input i { flex: none; width: 13px; height: 13px; border-radius: 50%; background: #141413; }
+
+.phone-old .phone-screen { position: relative; }
+.phone-old .phone-screen::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 48px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0), #ffffff 86%);
+  pointer-events: none;
+}
+
+@media (max-width: 640px) {
+  .facts { grid-template-columns: minmax(0, 1fr); gap: 11px; margin-top: 28px; }
+  .facts > div { display: flex; align-items: baseline; gap: 14px; }
+  .facts dt { flex: none; width: 62px; margin: 0; letter-spacing: 0.1em; }
+}
+
+@media (min-width: 861px) {
+  .cases-top { align-items: center; }
+}
+
+picture { display: block; }

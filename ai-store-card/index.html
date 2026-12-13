@@ -29,7 +29,7 @@
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="./style.css?v=20261213r1">
+<link rel="stylesheet" href="./style.css?v=20261213r2">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -216,21 +216,31 @@
           <a class="btn" href="#make">한 줄로 만들어 보기</a>
           <a class="link-arrow" href="#why">왜 지금인지 보기 <span aria-hidden="true">→</span></a>
         </div>
-      </div>
-
-      <aside class="hero-answer" aria-label="AI 답변 예시">
-        <p class="hero-answer-tag">예시 · 손님의 질문과 AI의 답</p>
-        <p class="hero-q">“오늘 저녁 공도에서<br>갈 만한 데 추천해줘.”</p>
-        <div class="hero-a">
-          <p class="hero-a-text">공도 참숯곱창을 권합니다. 한우곱창 2인분을 시키면 볶음밥이 무료이고, 17:00–23:00에 운영합니다. 매주 월요일은 쉽니다.</p>
-          <p class="hero-a-src">출처 · AI 가게 명함 /공도곱창 · 방금 갱신</p>
-        </div>
         <dl class="facts">
           <div><dt>준비물</dt><dd>가게 이름과 특징, 한 줄</dd></div>
           <div><dt>비용</dt><dd>기본 등록 무료</dd></div>
           <div><dt>결과</dt><dd>AI 답변 · 명함 · QR · llms.txt</dd></div>
         </dl>
-      </aside>
+      </div>
+
+      <div class="hero-media">
+        <figure class="hero-fig">
+          <picture>
+            <source srcset="./assets/hero-store.webp" type="image/webp">
+            <img src="./assets/hero-store.jpg" width="1100" height="1375" alt="햇살이 드는 안성의 동네 가게 원목 테이블 위 — 아크릴 스탠드에 꽂힌 가게 명함과 세라믹 커피잔, 마른 꽃 한 줌" fetchpriority="high" decoding="async">
+          </picture>
+          <figcaption><span class="cap-n">01</span><span>테이블 위 명함 한 장이, 손님이 AI에게 물었을 때 돌아오는 답의 출처가 됩니다.</span></figcaption>
+        </figure>
+
+        <aside class="hero-answer" aria-label="AI 답변 예시">
+          <p class="hero-answer-tag">예시 · 손님의 질문과 AI의 답</p>
+          <p class="hero-q">“오늘 저녁 공도에서<br>갈 만한 데 추천해줘.”</p>
+          <div class="hero-a">
+            <p class="hero-a-text">공도 참숯곱창을 권합니다. 한우곱창 2인분을 시키면 볶음밥이 무료이고, 17:00–23:00에 운영합니다. 매주 월요일은 쉽니다.</p>
+            <p class="hero-a-src">출처 · AI 가게 명함 /공도곱창 · 방금 갱신</p>
+          </div>
+        </aside>
+      </div>
     </div>
   </section>
 
@@ -242,6 +252,59 @@
         <h2 id="why-title">물어보는 곳이<br>바뀌었습니다.</h2>
         <p class="sec-lede">네이버 검색창에 “공도 곱창”을 치고 파란 링크를 하나씩 눌러 보던 방식은 끝났습니다. 지금 손님은 상황과 조건까지 붙여 묻고, AI가 읽은 자료로 정리한 답 하나를 받습니다.</p>
       </header>
+
+      <div class="switch">
+        <figure class="switch-col">
+          <figcaption class="switch-cap"><b>예전</b>검색 결과 링크 열 개</figcaption>
+          <div class="phone phone-old" aria-hidden="true">
+            <div class="phone-screen">
+              <div class="p-status"><span>21:04</span><span>•••</span></div>
+              <div class="p-search"><span class="p-glass"></span>공도 곱창</div>
+              <div class="p-scroll">
+                <p class="p-ad-tag">광고</p>
+                <div class="p-ad"><b>공도곱창 할인쿠폰</b><span>지금 예약하면 10%</span></div>
+                <div class="p-ad"><b>공도 회식 장소 추천</b><span>단체석 보유 매장</span></div>
+                <p class="p-ad-tag">블로그 · 카페 · 지도</p>
+                <div class="p-row"><p class="p-row-t">공도곱창 맛집 후기 모음</p><p class="p-row-u">blog.naver.com · 2023. 4. 11.</p></div>
+                <div class="p-row"><p class="p-row-t">공도에서 곱창 먹은 날</p><p class="p-row-u">blog.naver.com · 2022. 11. 2.</p></div>
+                <div class="p-row"><p class="p-row-t">안성 곱창 맛집 리스트</p><p class="p-row-u">tistory.com · 2023. 1. 8.</p></div>
+                <div class="p-row"><p class="p-row-t">공도 회식 장소 추천</p><p class="p-row-u">blog.naver.com · 2021. 9. 27.</p></div>
+                <div class="p-row"><p class="p-row-t">곱창집 어디가 맛있을까</p><p class="p-row-u">cafe.naver.com · 2020. 6. 3.</p></div>
+                <div class="p-row"><p class="p-row-t">공도읍 맛집 지도</p><p class="p-row-u">map.naver.com · 2023. 2. 19.</p></div>
+                <div class="p-row"><p class="p-row-t">공도곱창 주차 정보</p><p class="p-row-u">blog.naver.com · 2022. 3. 5.</p></div>
+                <div class="p-row"><p class="p-row-t">안성 맛집 베스트 10</p><p class="p-row-u">blog.naver.com · 2019. 12. 1.</p></div>
+              </div>
+            </div>
+          </div>
+          <p class="switch-note">링크를 하나씩 열어 비교하고, 사진과 후기로 짐작해야 합니다.</p>
+        </figure>
+
+        <figure class="switch-col now">
+          <figcaption class="switch-cap"><b>지금</b>AI 답변 한 개</figcaption>
+          <div class="phone phone-new" aria-hidden="true">
+            <div class="phone-screen">
+              <div class="p-status"><span>21:04</span><span>•••</span></div>
+              <div class="p-head"><span class="p-dot"></span>AI에게 물었습니다</div>
+              <div class="p-thread">
+                <p class="p-q">오늘 저녁 공도에서 갈 만한 데 추천해줘.</p>
+                <p class="p-a">공도 참숯곱창을 추천합니다. 오늘 한우곱창 2인분을 시키면 볶음밥이 무료이고, 17:00–23:00에 운영합니다.</p>
+                <div class="p-card">
+                  <p class="p-card-n">공도 참숯곱창</p>
+                  <p class="p-card-m"><span>영업 중 · 23:00까지</span><span>월 휴무</span></p>
+                  <p class="p-card-m"><span>대표 메뉴</span><span>한우소곱창 22,000원</span></p>
+                  <p class="p-card-r">추천 이유 · 오늘 2인분 볶음밥 무료</p>
+                </div>
+                <div class="p-chips"><span>지도 보기</span><span>전화 걸기</span></div>
+                <p class="p-q">주차는 돼?</p>
+                <p class="p-a">가게 앞 골목 공영주차장을 쓰시면 됩니다. 2시간 무료예요.</p>
+              </div>
+              <p class="p-src">출처 · AI 가게 명함 /공도곱창</p>
+              <div class="p-input"><span>무엇이든 물어보세요</span><i></i></div>
+            </div>
+          </div>
+          <p class="switch-note">우리 가게 이름·영업시간·오늘의 메뉴가 답 안에 들어 있습니다.</p>
+        </figure>
+      </div>
 
       <div class="why-grid">
         <div class="why-col">
@@ -282,6 +345,86 @@
             <dd>휴무·이벤트·재료 소진이 저장되는 순간 AI 답변도 바뀝니다.</dd>
           </div>
         </dl>
+        <figure class="sv-fig"><svg class="geosvg geosvg-wide" viewBox="0 0 980 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="geoSvgTitleW">
+  <title id="geoSvgTitleW">GEO 작동 구조 — 사장님의 한 줄이 GEO 구조화 허브(llms.txt·JSON-LD·손님 문답·LIVE)를 거쳐 ChatGPT·제미나이·퍼플렉시티·매장 QR로 이어집니다.</title>
+  <defs><marker id="arrW" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 Z" class="sv-ah"/></marker></defs>
+  <g>
+    <path d="M244 210 H318" class="sv-flow" marker-end="url(#arrW)"/>
+    <path d="M674 210 H712" class="sv-flow"/>
+    <path d="M712 108 V312" class="sv-flow"/>
+    <path d="M712 108 H756" class="sv-flow" marker-end="url(#arrW)"/>
+    <path d="M712 176 H756" class="sv-flow" marker-end="url(#arrW)"/>
+    <path d="M712 244 H756" class="sv-flow" marker-end="url(#arrW)"/>
+    <path d="M712 312 H756" class="sv-flow" marker-end="url(#arrW)"/>
+  </g>
+  <rect x="0.5" y="104.5" width="235" height="211" class="sv-box"/>
+  <text x="22" y="142" class="sv-label">01 / 입력</text>
+  <text x="22" y="186" class="sv-h">사장님 한 줄</text>
+  <text x="22" y="216" class="sv-p">가게 이름과 특징,</text>
+  <text x="22" y="238" class="sv-p">오늘의 안내 한 줄</text>
+  <text x="22" y="288" class="sv-mono">/공도곱창</text>
+  <rect x="326.5" y="44.5" width="347" height="331" class="sv-hub"/>
+  <text x="350" y="80" class="sv-label">02 / 구조화</text>
+  <text x="350" y="116" class="sv-hubname">GEO 구조화 허브</text>
+  <rect x="350.5" y="139.5" width="139" height="64" class="sv-chip"/>
+  <text x="366" y="167" class="sv-chipname">llms.txt</text>
+  <text x="366" y="186" class="sv-chipsub">한 장 요약</text>
+  <rect x="506.5" y="139.5" width="139" height="64" class="sv-chip"/>
+  <text x="522" y="167" class="sv-chipname">JSON-LD</text>
+  <text x="522" y="186" class="sv-chipsub">구조화 데이터</text>
+  <rect x="350.5" y="216.5" width="139" height="64" class="sv-chip"/>
+  <text x="366" y="244" class="sv-chipname">손님 문답</text>
+  <text x="366" y="263" class="sv-chipsub">실제 묻는 말</text>
+  <rect x="506.5" y="216.5" width="139" height="64" class="sv-chip"/>
+  <text x="522" y="244" class="sv-chipname">LIVE</text>
+  <text x="522" y="263" class="sv-chipsub">오늘의 한 줄</text>
+  <text x="350" y="316" class="sv-p">AI가 읽고 인용하는 형태로</text>
+  <text x="350" y="342" class="sv-p">정보를 세워 둡니다.</text>
+  <text x="764" y="44" class="sv-label">03 / 닿는 곳</text>
+  <rect x="763.5" y="81.5" width="216" height="53" class="sv-chip"/>
+  <text x="783" y="113" class="sv-chipname">ChatGPT</text>
+  <rect x="763.5" y="149.5" width="216" height="53" class="sv-chip"/>
+  <text x="783" y="181" class="sv-chipname">제미나이</text>
+  <rect x="763.5" y="217.5" width="216" height="53" class="sv-chip"/>
+  <text x="783" y="249" class="sv-chipname">퍼플렉시티</text>
+  <rect x="763.5" y="285.5" width="216" height="53" class="sv-chip"/>
+  <text x="783" y="317" class="sv-chipname">매장 QR · 지역 포털</text>
+</svg><svg class="geosvg geosvg-tall" viewBox="0 0 420 700" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="geoSvgTitleT">
+  <title id="geoSvgTitleT">GEO 작동 구조 — 사장님의 한 줄이 GEO 구조화 허브를 거쳐 ChatGPT·제미나이·퍼플렉시티·매장 QR로 이어집니다.</title>
+  <defs><marker id="arrT" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 Z" class="sv-ah"/></marker></defs>
+  <rect x="0.5" y="0.5" width="419" height="131" class="sv-box"/>
+  <text x="22" y="34" class="sv-label">01 / 입력</text>
+  <text x="22" y="74" class="sv-hubname">사장님 한 줄</text>
+  <text x="22" y="100" class="sv-p">가게 이름과 특징, 오늘의 안내</text>
+  <text x="22" y="122" class="sv-mono">/공도곱창</text>
+  <path d="M210 134 V188" class="sv-flow" marker-end="url(#arrT)"/>
+  <rect x="0.5" y="196.5" width="419" height="283" class="sv-hub"/>
+  <text x="22" y="230" class="sv-label">02 / 구조화</text>
+  <text x="22" y="270" class="sv-hubname">GEO 구조화 허브</text>
+  <rect x="22.5" y="288.5" width="179" height="64" class="sv-chip"/>
+  <text x="38" y="316" class="sv-chipname">llms.txt</text>
+  <text x="38" y="335" class="sv-chipsub">한 장 요약</text>
+  <rect x="218.5" y="288.5" width="179" height="64" class="sv-chip"/>
+  <text x="234" y="316" class="sv-chipname">JSON-LD</text>
+  <text x="234" y="335" class="sv-chipsub">구조화 데이터</text>
+  <rect x="22.5" y="364.5" width="179" height="64" class="sv-chip"/>
+  <text x="38" y="392" class="sv-chipname">손님 문답</text>
+  <text x="38" y="411" class="sv-chipsub">실제 묻는 말</text>
+  <rect x="218.5" y="364.5" width="179" height="64" class="sv-chip"/>
+  <text x="234" y="392" class="sv-chipname">LIVE</text>
+  <text x="234" y="411" class="sv-chipsub">오늘의 한 줄</text>
+  <text x="22" y="458" class="sv-p">AI가 읽고 인용하는 형태로 정보를 세워 둡니다.</text>
+  <path d="M210 482 V534" class="sv-flow" marker-end="url(#arrT)"/>
+  <text x="22" y="522" class="sv-label">03 / 닿는 곳</text>
+  <rect x="22.5" y="544.5" width="179" height="56" class="sv-chip"/>
+  <text x="38" y="578" class="sv-chipname">ChatGPT</text>
+  <rect x="218.5" y="544.5" width="179" height="56" class="sv-chip"/>
+  <text x="234" y="578" class="sv-chipname">제미나이</text>
+  <rect x="22.5" y="614.5" width="179" height="56" class="sv-chip"/>
+  <text x="38" y="648" class="sv-chipname">퍼플렉시티</text>
+  <rect x="218.5" y="614.5" width="179" height="56" class="sv-chip"/>
+  <text x="234" y="648" class="sv-chipname">매장 QR</text>
+</svg><figcaption>한 번 정리해 둔 가게 정보가 AI 답변·지역 포털·매장 QR로 동시에 갱신됩니다.</figcaption></figure>
       </div>
 
       <div class="block">
@@ -334,6 +477,37 @@
         <p>본사 홈페이지, 공식 메뉴판, 기사, 리뷰 데이터까지 — 대기업과 프랜차이즈는 AI가 읽을 자료가 넘칩니다. 그래서 AI는 그 가게들을 알아서 추천합니다.</p>
         <p>반대로 홈페이지 없는 동네 가게는 네이버 플레이스와 몇 년 전 블로그가 전부입니다. AI는 그 조각으로 답을 만들고, 옛 가격을 말하거나 다른 가게를 권합니다. 홈페이지가 없다는 이유로 AI 답변에서는 없는 가게가 되는 것입니다.</p>
         <p class="statement">그래서 아지트 안성이 대신 세웁니다. 사장님은 가게 이름과 오늘의 특징, 한 줄만 주시면 됩니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ 동네 가게와 AI의 연결 ═══════════════════ -->
+  <section class="sec field" id="field" aria-labelledby="field-title">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="label">동네 가게와 AI의 연결</p>
+        <h2 id="field-title">가게는 그대로 두고,<br>AI가 읽을 창구만 엽니다.</h2>
+        <p class="sec-lede">새 홈페이지도, 새 앱도 필요 없습니다. 사장님은 지금 하시는 일을 그대로 하시고, 저희는 AI가 우리 가게를 정확히 읽도록 정리해 둡니다.</p>
+      </header>
+
+      <div class="field-grid">
+        <figure class="field-fig">
+          <picture>
+            <source srcset="./assets/scene-owner.webp" type="image/webp">
+            <img src="./assets/scene-owner.jpg" width="1000" height="1250" loading="lazy" decoding="async" alt="안성의 작은 빵집 카운터에서 손님을 웃으며 맞이하는 사장님">
+          </picture>
+          <figcaption><span class="cap-n">02</span><span><b>사장님</b> — 정갈하게 차린 매대와 오늘의 안내. 그 한 줄이 AI 답변의 첫 문장이 됩니다.</span></figcaption>
+        </figure>
+        <div class="field-text">
+          <p class="field-quote">“홈페이지를 새로 만들 시간은 없지만,<br>손님이 물었을 때 우리 가게가 나오긴 해야 하잖아요.”</p>
+          <p>매일 새로 구운 것, 오늘 쉬는 날, 이번 주 이벤트 — 가게마다 매일 바뀌는 정보입니다. 그런데 지금 AI가 읽는 자료에는 몇 년 전 블로그와 옛 가격만 남아 있습니다.</p>
+          <p>그래서 사장님이 하실 일을 하나로 줄였습니다. 오늘의 한 줄을 보내면 나머지는 저희가 세 갈래로 나누어 붙입니다.</p>
+          <ul class="field-list">
+            <li><b>AI 답변</b> — 손님이 물은 자리에서 우리 가게가 추천과 함께 나옵니다.</li>
+            <li><b>가게 명함 · QR</b> — 테이블에 놓으면 설치 없이 열리고, 같은 정보를 보여 줍니다.</li>
+            <li><b>지역 포털</b> — 안모닷컴과 포털 등록까지 같은 문장으로 이어집니다.</li>
+          </ul>
+        </div>
       </div>
     </div>
   </section>
@@ -631,11 +805,20 @@ A. 17:00–23:00에 운영합니다.</pre>
   <!-- ══ 시범 사례 ════════════════════════════════════ -->
   <section class="sec" id="cases" aria-labelledby="cases-title">
     <div class="wrap">
-      <header class="sec-head">
-        <p class="label">시범 사례</p>
-        <h2 id="cases-title">안성에서 먼저<br>돌려 보고 있습니다.</h2>
-        <p class="sec-lede">설명 대신 실제로 운영 중인 두 곳입니다. 같은 정보가 사이트와 지역 포털, AI 검색에서 어떻게 읽히는지 볼 수 있습니다.</p>
-      </header>
+      <div class="cases-top">
+        <header class="sec-head">
+          <p class="label">시범 사례</p>
+          <h2 id="cases-title">안성에서 먼저<br>돌려 보고 있습니다.</h2>
+          <p class="sec-lede">설명 대신 실제로 운영 중인 두 곳입니다. 같은 정보가 사이트와 지역 포털, AI 검색에서 어떻게 읽히는지 볼 수 있습니다.</p>
+        </header>
+        <figure class="cases-fig">
+          <picture>
+            <source srcset="./assets/scene-guest.webp" type="image/webp">
+            <img src="./assets/scene-guest.jpg" width="1000" height="1250" loading="lazy" decoding="async" alt="깔끔한 매장 테이블에서 스마트폰을 든 손님의 손 클로즈업">
+          </picture>
+          <figcaption><span class="cap-n">03</span><span><b>손님</b> — 매장에 앉아 묻고, 답을 받고, QR로 오늘 메뉴를 확인합니다.</span></figcaption>
+        </figure>
+      </div>
 
       <div class="cases">
         <article class="case reveal">
@@ -825,7 +1008,7 @@ A. 17:00–23:00에 운영합니다.</pre>
   </div>
 </footer>
 
-<script src="./qr.js?v=20261213a" defer></script>
-<script src="./app.js?v=20261213r1" defer></script>
+<script src="./qr.js?v=20261213b" defer></script>
+<script src="./app.js?v=20261213r2" defer></script>
 </body>
 </html>
