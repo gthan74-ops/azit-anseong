@@ -512,7 +512,7 @@ section[id],div[id]{scroll-margin-top:84px}
 .pub:active{background:var(--ink);border-color:var(--ink);color:var(--paper)}
 
 .secnav{border-top:1px solid var(--line-soft);overflow:hidden}
-.secnav-in{display:flex;gap:16px;padding:0 var(--pad);overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;min-width:0}
+.secnav-in{display:flex;gap:16px;padding:0 var(--pad);max-width:var(--max);margin-inline:auto;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;min-width:0}
 .secnav-in::-webkit-scrollbar{display:none}
 .secnav a{position:relative;flex:none;padding:8px 0 7px;font-size:12.5px;font-weight:500;color:var(--muted);text-decoration:none;letter-spacing:-.01em}
 .secnav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1.5px;background:var(--seal);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
