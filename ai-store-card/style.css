@@ -139,9 +139,16 @@ section[id],div[id]{scroll-margin-top:84px}
 .hero-spec dd{margin:0;font-family:var(--serif);font-size:16px;letter-spacing:-.01em}
 .hero-spec div:last-child dd{color:var(--seal)}
 
+.hero-acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:clamp(24px,3vw,32px)}
+.hero-acts .btn{min-width:0}
+
 @media (max-width:860px){
   .hero-in{grid-template-columns:1fr;align-items:start;gap:26px}
   .hero-spec{display:block}
+}
+@media (max-width:480px){
+  .hero-acts{gap:8px}
+  .hero-acts .btn{width:100%}
 }
 
 /* generator */
@@ -289,6 +296,57 @@ section[id],div[id]{scroll-margin-top:84px}
   .is-gen .panel-body > *{animation:none}
 }
 
+/* ── 02 generator section ─────────────────────────────── */
+
+.make-sec .hero-make{margin-top:0}
+.make-sec .sec-head{margin-bottom:clamp(18px,2.6vw,30px)}
+
+/* ── why (01) ─────────────────────────────────────────── */
+
+.why .sec-head{margin-bottom:0}
+.why-step{display:grid;grid-template-columns:clamp(28px,5vw,72px) minmax(0,1fr);gap:clamp(12px,2.4vw,36px);padding:clamp(26px,3.4vw,40px) 0;border-top:1px solid var(--line)}
+.why-step:first-of-type{margin-top:clamp(26px,3.6vw,44px)}
+.why-num{font-family:var(--serif);font-size:clamp(20px,2.2vw,26px);color:var(--seal);line-height:1;letter-spacing:0;padding-top:2px}
+.why-body{min-width:0}
+.why-body h3{font-size:clamp(19px,2.1vw,25px);font-weight:600;letter-spacing:-.025em}
+.why-body > p{margin-top:12px;font-size:14.5px;line-height:1.82;color:var(--muted);max-width:68ch}
+.why-body > p + .table-wrap,.why-body > p + .trade,.why-body > p + .geo-def,.why-body > p + .urgent{margin-top:clamp(18px,2.4vw,26px)}
+
+/* 예전 검색 vs 지금 AI */
+
+.trade{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);max-width:940px}
+.trade-col{background:var(--card);padding:clamp(14px,2vw,20px) clamp(14px,2vw,20px) 18px;min-width:0}
+.trade-col.now{background:var(--paper-2)}
+.trade-h{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.trade-h span{font-family:var(--mono);font-size:9.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.trade-h b{font-size:12.5px;font-weight:600;letter-spacing:-.01em;color:var(--ink);margin-left:auto}
+.trade-flow{margin-top:10px;border-top:1px solid var(--line-soft)}
+.trade-flow li{position:relative;padding:9px 0 9px 20px;font-size:12.5px;line-height:1.6;color:var(--ink);border-bottom:1px solid var(--line-soft);counter-increment:tstep}
+.trade-flow li::before{content:counter(tstep);position:absolute;left:0;top:10px;font-family:var(--mono);font-size:9px;color:var(--muted)}
+.trade-flow li:last-child{border-bottom:0}
+.trade-flow li.is-weak{color:var(--seal);font-weight:600}
+.trade-flow{counter-reset:tstep}
+
+@media (max-width:700px){
+  .trade{grid-template-columns:1fr}
+}
+
+/* GEO 정의 */
+
+.geo-def{border:1px solid var(--ink);background:var(--card);padding:clamp(16px,2.4vw,26px);max-width:940px}
+.geo-term{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.geo-term .mono{font-size:11px;letter-spacing:.16em;color:var(--paper);background:var(--seal);padding:3px 8px;line-height:1.4}
+.geo-term b{font-family:var(--serif);font-weight:400;font-size:clamp(17px,1.9vw,22px);letter-spacing:-.01em}
+.geo-ko{margin-top:10px;font-size:14px;font-weight:600;color:var(--ink);line-height:1.62}
+.geo-parts{display:grid;grid-template-columns:1fr 1fr;column-gap:clamp(16px,2.6vw,32px);margin-top:14px;border-top:1px solid var(--line-soft)}
+.geo-parts li{padding:11px 0;border-bottom:1px solid var(--line-soft);font-size:12.5px;line-height:1.62;color:var(--muted);min-width:0}
+.geo-parts .mono{display:block;font-size:9.5px;letter-spacing:.12em;color:rgba(23,21,15,.45)}
+.geo-parts b{display:block;font-size:12.5px;font-weight:640;color:var(--ink);letter-spacing:-.01em;margin:2px 0}
+
+@media (max-width:700px){
+  .geo-parts{grid-template-columns:1fr}
+}
+
 /* ── problem band ─────────────────────────────────────── */
 
 .band{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--paper-2)}
@@ -300,6 +358,21 @@ section[id],div[id]{scroll-margin-top:84px}
 .facts li{font-size:12px;color:var(--muted);display:flex;align-items:baseline;gap:7px}
 .facts .mono{font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:rgba(23,21,15,.42)}
 .facts strong{font-family:var(--serif);font-size:19px;font-weight:500;color:var(--ink);letter-spacing:-.01em}
+
+/* 급한 이유 강조 */
+
+.urgent{background:var(--night);color:var(--night-ink);padding:clamp(18px,2.6vw,28px);max-width:940px}
+.urgent-k{font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:#D08A6E}
+.urgent-line{margin-top:10px;font-family:var(--serif);font-size:clamp(19px,2.2vw,26px);line-height:1.38;letter-spacing:-.02em;color:var(--night-ink)}
+.urgent-line em{font-style:normal;color:#E8A183;box-shadow:inset 0 -.3em 0 rgba(232,161,131,.18)}
+.urgent-sub{margin-top:12px;font-size:13px;line-height:1.72;color:rgba(247,244,236,.66);max-width:56ch}
+
+/* 마무리 */
+
+.why-close{margin-top:clamp(26px,3.4vw,42px)}
+.why-close .facts{margin-top:clamp(20px,2.6vw,28px)}
+.why-foot{margin-top:14px;font-size:12px;line-height:1.7;color:var(--muted);max-width:70ch}
+.why-close .text-link{margin-top:clamp(18px,2.4vw,26px)}
 
 /* ── sections ─────────────────────────────────────────── */
 
