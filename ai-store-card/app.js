@@ -318,7 +318,7 @@
 
     var url = cardUrl(store.name);
     qrInto(el.cardQr, url, 78);
-    el.cardUrl.textContent = url.replace(/^https?:\/\//, '');
+    el.cardUrl.innerHTML = 'gthan74-ops.github.io<br>/azit-anseong/ai-store-card/?c=' + esc(store.name.replace(/\s+/g, '').slice(0, 12));
 
     el.llms.textContent =
       '# ' + store.name + ' (' + store.code + ')\n' +
