@@ -1,8 +1,9 @@
-/* AI 가게 명함 — 한 줄 생성기 · 업종 예시 탭 · QR */
+/* AI 가게 명함 / 아지트 안성 — 한 줄 생성기 · 업종 예시 · QR (2026.12 리뉴얼) */
 (function () {
   'use strict';
 
   var SITE = 'https://gthan74-ops.github.io/azit-anseong/ai-store-card/';
+  var IS_MINI = document.documentElement.hasAttribute('data-wide');
 
   /* ── 업종별 기본값 ─────────────────────────────────── */
   var CATS = {
@@ -12,7 +13,6 @@
       place: '경기 안성시 공도읍 만정리',
       menu: '곱창 · 볶음밥 · 주류',
       type: 'Restaurant',
-      cuisine: '한식 · 숯불구이',
       prefix: '오늘은 ',
       ask: '{name} 오늘 뭐가 좋아?',
       close: '자리가 없을 수 있으니 방문 전에 전화로 확인해 보세요.'
@@ -79,7 +79,7 @@
     }
   };
 
-  /* ── 예시 가게 6곳 (업종 갤러리와 같은 정보) ─────────── */
+  /* ── 예시 가게 6곳 ────────────────────────────────── */
   var PRESETS = [
     {
       key: '공도곱창', name: '공도 참숯곱창', code: '/공도곱창', cat: 'food',
@@ -89,7 +89,11 @@
       hours: '17:00–23:00 · 매주 월 휴무',
       place: '경기 안성시 공도읍 만정리',
       menu: '한우소곱창 22,000 · 야채곱창 13,000',
-      cuisine: '숯불 곱창'
+      points: [
+        '오늘의 이벤트가 AI 답변 첫 문장에 옵니다.',
+        '2인분 주문 조건까지 정확히 안내합니다.',
+        '월요일 휴무가 지도와 AI 답변에 함께 반영됩니다.'
+      ]
     },
     {
       key: '오늘의식빵', name: '오늘의식빵', code: '/오늘의식빵', cat: 'bakery',
@@ -98,7 +102,12 @@
       say: '오늘은 아침 8시에 갓 구운 소금빵을 냅니다.',
       hours: '08:00–19:00 · 재료 소진 시 마감',
       place: '경기 안성시 공도읍',
-      menu: '소금빵 3,000 · 식빵 6,500 · 커피 3,500'
+      menu: '소금빵 3,000 · 식빵 6,500 · 커피 3,500',
+      points: [
+        '굽는 시간이 손님의 방문 시간을 정합니다.',
+        '잔여 수량과 마감 안내를 한 줄로 바꿉니다.',
+        '픽업 예약 문의가 명함에서 바로 이어집니다.'
+      ]
     },
     {
       key: '황금배소금', name: '황금배소금', code: '/황금배소금', cat: 'local',
@@ -107,7 +116,12 @@
       say: '안성 배즙을 다섯 번 코팅한 천일염입니다.',
       hours: '10:00–18:00 · 주말에도 열립니다',
       place: '경기 안성시 공도읍 아지트 안성',
-      menu: '황금배소금 120g · 스틱 포장 · 시식 세트'
+      menu: '황금배소금 120g · 스틱 포장 · 시식 세트',
+      points: [
+        '원재료와 만드는 방식을 AI가 정확히 인용합니다.',
+        '지역 특산품은 이야기가 곧 검색 결과가 됩니다.',
+        '시식·구매 문의가 명함 한 번에 이어집니다.'
+      ]
     },
     {
       key: '결헤어살롱', name: '결 헤어살롱', code: '/결헤어살롱', cat: 'beauty',
@@ -116,7 +130,12 @@
       say: '한 사람씩 예약받는 두피 클리닉을 합니다.',
       hours: '화–일 10:00–19:00 · 월 휴무',
       place: '경기 안성시 공도읍',
-      menu: '커트 · 두피 클리닉 · 헤어 스파'
+      menu: '커트 · 두피 클리닉 · 헤어 스파',
+      points: [
+        '예약제·주차·휴무를 먼저 알려 헛걸음을 막습니다.',
+        '디자이너별 메뉴와 가격을 명함에 담습니다.',
+        '예약 문의가 AI 답변에서 바로 이어집니다.'
+      ]
     },
     {
       key: '만정도자기공방', name: '만정 도자기공방', code: '/만정도자기공방', cat: 'class',
@@ -125,7 +144,12 @@
       say: '이번 주 토요일 오후 2시 원데이 클래스에 두 자리가 남았습니다.',
       hours: '수–일 10:00–18:00 · 클래스 예약제',
       place: '경기 안성시 공도읍 만정리',
-      menu: '원데이 클래스 · 정규반 · 재료 포함'
+      menu: '원데이 클래스 · 정규반 · 재료 포함',
+      points: [
+        '클래스 시간과 잔여 자리를 오늘 기준으로 알립니다.',
+        '재료비와 소요 시간을 미리 안내합니다.',
+        '블로그 후기 대신 공식 정보로 예약을 받습니다.'
+      ]
     },
     {
       key: '한길열쇠', name: '한길열쇠', code: '/한길열쇠', cat: 'service',
@@ -135,7 +159,12 @@
       ask: '{name} 지금 출장 돼?',
       hours: '09:00–21:00 · 연중무휴',
       place: '경기 안성시 공도읍',
-      menu: '출장 열쇠 · 도어락 교체 · 잠금 수리'
+      menu: '출장 열쇠 · 도어락 교체 · 잠금 수리',
+      points: [
+        '출장 가능 지역과 도착 시간을 먼저 알려 줍니다.',
+        '야간·휴일 운영 여부가 실시간으로 바뀝니다.',
+        '급할 때 전화 연결이 명함 한 번에 됩니다.'
+      ]
     }
   ];
 
@@ -246,7 +275,7 @@
     };
   }
 
-  /* ── QR 주소 ──────────────────────────────────────── */
+  /* ── QR ───────────────────────────────────────────── */
   function cardUrl(name) {
     var short = String(name).replace(/\s+/g, '').slice(0, 12);
     var url = SITE + '?c=' + encodeURIComponent(short);
@@ -254,15 +283,15 @@
     return url;
   }
 
-  function qrInto(el, url, size) {
+  function qrInto(el, url) {
     if (!el) return;
     if (typeof qrSvg !== 'function') { el.textContent = ''; return; }
-    var svg = qrSvg(url, { quiet: 2, dark: '#17150F', light: '#FFFFFF' });
+    var svg = qrSvg(url, { quiet: 2, dark: '#141413', light: '#ffffff' });
     if (!svg) return;
     el.innerHTML = svg;
   }
 
-  /* ── 화면 요소 ────────────────────────────────────── */
+  /* ── 화면 요소 ─────────────────────────────────────── */
   var el = {
     form: document.getElementById('makeForm'),
     input: document.getElementById('lineInput'),
@@ -272,7 +301,6 @@
     aiText: document.getElementById('aiText'),
     aiSrc: document.getElementById('aiSrc'),
     aiApi: document.getElementById('aiApi'),
-    aiMini: document.getElementById('aiMiniCard'),
     cardCode: document.getElementById('cardCode'),
     cardName: document.getElementById('cardName'),
     cardHours: document.getElementById('cardHours'),
@@ -287,38 +315,42 @@
   };
   if (!el.form) return;
 
-  var current = null;
   var typingTimer = null;
   var started = false;
+  var dirty = false;
+  var LS_KEY = 'card.line';
 
-  function menuHtml(menu) {
-    return '<b>대표 메뉴</b>' + esc(menu);
+  /* 미니앱에서만 마지막 한 줄을 이 기기에 남긴다 */
+  if (IS_MINI) {
+    try {
+      var saved = window.localStorage.getItem(LS_KEY);
+      if (saved) el.input.value = saved;
+    } catch (e) { /* 저장이 막혀 있어도 화면은 그대로 동작한다 */ }
+  }
+
+  function today() {
+    var d = new Date();
+    var mm = ('0' + (d.getMonth() + 1)).slice(-2);
+    var dd = ('0' + d.getDate()).slice(-2);
+    return d.getFullYear() + '-' + mm + '-' + dd;
   }
 
   function render(store, animate) {
-    current = store;
-    var promoHtml = store.feature ? esc(store.feature) : '오늘의 안내는 등록 후 표시됩니다';
-
     el.aiAsk.textContent = store.ask;
     el.aiText.textContent = store.ai;
     el.aiSrc.textContent = '출처 · AI 가게 명함 ' + store.code + ' · 방금 갱신';
-    el.aiApi.textContent = 'GET /v1/stores/' + store.code.replace(/^\//, '') + ' → 200 OK · 0.2s';
-
-    el.aiMini.innerHTML =
-      '<div class="mini-top"><span class="mini-code mono">' + esc(store.code) + '</span><span class="mini-badge">공식</span></div>' +
-      '<p class="mini-name">' + esc(store.name) + '</p>' +
-      '<p class="mini-line">' + esc(store.hours) + '</p>' +
-      (store.feature ? '<p class="mini-promo">' + esc(store.feature) + '</p>' : '');
+    el.aiApi.textContent = 'GET /v1/stores/' + store.code.replace(/^\//, '') + ' · 200 OK · 0.2s';
 
     el.cardCode.textContent = store.code;
     el.cardName.textContent = store.name;
-    el.cardHours.innerHTML = esc(store.hours.split('·')[0].trim()) + '<br>' + esc(store.place);
-    el.cardMenu.innerHTML = menuHtml(store.menu);
-    el.cardPromo.textContent = promoHtml;
+    el.cardHours.textContent = store.hours.split('·')[0].trim() + ' · ' + store.place;
+    el.cardMenu.innerHTML = '<b>대표 메뉴</b>' + esc(store.menu);
+    el.cardPromo.textContent = store.feature || '오늘의 안내는 등록 후 표시됩니다';
 
     var url = cardUrl(store.name);
-    qrInto(el.cardQr, url, 78);
-    el.cardUrl.innerHTML = 'gthan74-ops.github.io<br>/azit-anseong/ai-store-card/?c=' + esc(store.name.replace(/\s+/g, '').slice(0, 12));
+    qrInto(el.cardQr, url);
+    el.cardUrl.textContent = 'gthan74-ops.github.io/azit-anseong/ai-store-card/?c=' +
+      store.name.replace(/\s+/g, '').slice(0, 12);
 
     el.llms.textContent =
       '# ' + store.name + ' (' + store.code + ')\n' +
@@ -350,7 +382,7 @@
         streetAddress: street
       },
       openingHours: store.hours.split('·')[0].trim(),
-      url: 'https://gthan74-ops.github.io/azit-anseong/ai-store-card/',
+      url: SITE,
       sameAs: ['https://gthan74-ops.github.io/azit-anseong/', 'https://gthan74-ops.github.io/anmo-potal/'],
       parentOrganization: { '@type': 'Organization', name: '아지트 안성' }
     }, null, 2);
@@ -362,13 +394,6 @@
     }
   }
 
-  function today() {
-    var d = new Date();
-    var mm = ('0' + (d.getMonth() + 1)).slice(-2);
-    var dd = ('0' + d.getDate()).slice(-2);
-    return d.getFullYear() + '-' + mm + '-' + dd;
-  }
-
   function generate(animate, label) {
     var t0 = (window.performance && performance.now) ? performance.now() : Date.now();
     var store = buildStore(el.input.value);
@@ -376,9 +401,13 @@
     var dt = ((window.performance && performance.now) ? performance.now() : Date.now()) - t0;
     if (el.state) {
       var ms = dt < 10 ? '0.01초' : (dt / 1000).toFixed(2) + '초';
-      el.state.textContent = (label || '3개 동시 생성') + ' · ' + ms;
+      el.state.textContent = (label || '방금 만든 결과') + ' · ' + ms;
       el.state.classList.add('is-fresh');
       setTimeout(function () { el.state.classList.remove('is-fresh'); }, 1400);
+    }
+    if (IS_MINI && dirty) {
+      try { window.localStorage.setItem(LS_KEY, el.input.value); } catch (e) { /* 무시 */ }
+      dirty = false;
     }
     started = true;
     syncChips();
@@ -386,7 +415,7 @@
 
   function syncChips() {
     var v = (el.input.value || '').replace(/\s+/g, ' ').trim();
-    var chips = document.querySelectorAll('.make-chips .chip');
+    var chips = document.querySelectorAll('.chips .chip');
     for (var i = 0; i < chips.length; i++) {
       chips[i].classList.toggle('is-on', chips[i].dataset.line === v);
     }
@@ -394,33 +423,32 @@
 
   el.form.addEventListener('submit', function (e) {
     e.preventDefault();
-    generate(true, '3개 동시 생성');
-    if (window.innerWidth < 980) {
-      var stage = el.stage;
-      if (stage) stage.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    dirty = true;
+    generate(true, '세 가지 동시 생성');
+    if (window.innerWidth < 1020 && el.stage) {
+      el.stage.scrollIntoView({ behavior: 'smooth', block: 'start' });
     }
   });
 
-  if (el.input) {
-    el.input.addEventListener('input', function () {
-      syncChips();
-      if (!started) return;
-      clearTimeout(typingTimer);
-      if (el.state) el.state.textContent = '다시 만드는 중…';
-      typingTimer = setTimeout(function () { generate(false, '방금 갱신'); }, 420);
-    });
-  }
+  el.input.addEventListener('input', function () {
+    syncChips();
+    if (!started) return;
+    dirty = true;
+    clearTimeout(typingTimer);
+    if (el.state) el.state.textContent = '다시 만드는 중…';
+    typingTimer = setTimeout(function () { generate(false, '방금 갱신'); }, 420);
+  });
 
-  document.querySelectorAll('.make-chips .chip').forEach(function (btn) {
+  document.querySelectorAll('.chips .chip').forEach(function (btn) {
     btn.addEventListener('click', function () {
       el.input.value = btn.dataset.line;
-      generate(true, '3개 동시 생성');
+      dirty = true;
+      generate(true, '세 가지 동시 생성');
     });
   });
 
-  /* 코드 탭 */
-  var codeTabs = document.querySelectorAll('.code-tab');
-  var blocks = { llms: el.llms, json: el.json };
+  /* ── 코드 탭 ──────────────────────────────────────── */
+  var codeTabs = document.querySelectorAll('.panel .tab');
   codeTabs.forEach(function (tab) {
     tab.addEventListener('click', function () {
       var key = tab.dataset.file;
@@ -429,14 +457,13 @@
         t.classList.toggle('is-on', on);
         t.setAttribute('aria-selected', on ? 'true' : 'false');
       });
-      Object.keys(blocks).forEach(function (k) {
-        if (blocks[k]) blocks[k].hidden = (k !== key);
-      });
+      if (el.llms) el.llms.hidden = (key !== 'llms');
+      if (el.json) el.json.hidden = (key !== 'json');
       if (el.copyState) el.copyState.textContent = 'AI가 이 파일을 먼저 읽습니다';
     });
   });
 
-  /* 복사 */
+  /* ── 복사 (공개 페이지) ───────────────────────────── */
   if (el.copyBtn) {
     el.copyBtn.addEventListener('click', function () {
       var target = el.json && !el.json.hidden ? el.json.textContent : (el.llms ? el.llms.textContent : '');
@@ -464,44 +491,75 @@
     });
   }
 
-  /* 업종 예시 탭 */
-  document.querySelectorAll('.gcard').forEach(function (card) {
-    var tabs = card.querySelectorAll('.gtabs button');
-    tabs.forEach(function (tab) {
-      tab.addEventListener('click', function () {
-        var name = tab.dataset.tab;
-        tabs.forEach(function (t) {
-          var on = t === tab;
-          t.classList.toggle('is-on', on);
-          t.setAttribute('aria-selected', on ? 'true' : 'false');
-        });
-        card.querySelectorAll('.gpane').forEach(function (pane) {
-          pane.hidden = pane.dataset.pane !== name;
-        });
-      });
+  /* ── 업종 예시 ────────────────────────────────────── */
+  var exCode = document.getElementById('exCode');
+  var exTitle = document.getElementById('exTitle');
+  var exLine = document.getElementById('exLine');
+  var exAsk = document.getElementById('exAsk');
+  var exAnswer = document.getElementById('exAnswer');
+  var exPoints = document.getElementById('exPoints');
+  var exQr = document.getElementById('exQr');
+  var exLoad = document.getElementById('exLoad');
+  var exItems = Array.prototype.slice.call(document.querySelectorAll('.ex-item'));
+  var exTabs = Array.prototype.slice.call(document.querySelectorAll('.ex-tab'));
+  var exPanes = Array.prototype.slice.call(document.querySelectorAll('.ex-pane'));
+  var exCurrent = PRESETS[0];
+
+  function selectStore(i) {
+    var preset = PRESETS[i];
+    if (!preset) return;
+    exCurrent = preset;
+    var store = buildStore(preset.line);
+    if (exCode) exCode.textContent = store.code;
+    if (exTitle) exTitle.textContent = store.name;
+    if (exLine) exLine.textContent = preset.feature;
+    if (exAsk) exAsk.textContent = store.ask;
+    if (exAnswer) exAnswer.textContent = store.ai;
+    if (exPoints) {
+      exPoints.innerHTML = preset.points.map(function (p) { return '<li>' + esc(p) + '</li>'; }).join('');
+    }
+    qrInto(exQr, cardUrl(preset.name));
+    if (exLoad) exLoad.dataset.load = preset.line;
+    if (exLoad) exLoad.innerHTML = '이 가게로 체험하기 <span aria-hidden="true">→</span>';
+    exItems.forEach(function (btn, idx) {
+      var on = idx === i;
+      btn.classList.toggle('is-on', on);
+      btn.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
+    setExPane('ai');
+  }
+
+  function setExPane(name) {
+    exTabs.forEach(function (t) {
+      var on = t.dataset.pane === name;
+      t.classList.toggle('is-on', on);
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
+    exPanes.forEach(function (pane) {
+      pane.hidden = pane.dataset.pane !== name;
+    });
+  }
+
+  exItems.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      selectStore(parseInt(btn.dataset.store, 10));
     });
   });
-
-  /* 예시 카드 QR + 체험 버튼 */
-  document.querySelectorAll('.gqr').forEach(function (box) {
-    var name = box.dataset.qr;
-    if (!name) return;
-    qrInto(box, cardUrl(name), 104);
+  exTabs.forEach(function (tab) {
+    tab.addEventListener('click', function () { setExPane(tab.dataset.pane); });
   });
-
-  document.querySelectorAll('.gload').forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      el.input.value = btn.dataset.load;
-      generate(true, '3개 동시 생성');
+  if (exLoad) {
+    exLoad.addEventListener('click', function () {
+      el.input.value = exCurrent.line;
+      dirty = true;
+      generate(true, '세 가지 동시 생성');
       var target = document.getElementById('make');
       if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      if (el.input) {
-        setTimeout(function () { el.input.focus({ preventScroll: true }); }, 420);
-      }
     });
-  });
+  }
+  if (exItems.length) selectStore(0);
 
-  /* ── 주소의 ?c= 로 같은 가게 다시 열기 ──────────────── */
+  /* ── ?c= 로 같은 가게 다시 열기 ───────────────────── */
   function fromQuery() {
     var name = '';
     try {
@@ -513,17 +571,40 @@
     return true;
   }
 
-  generate(false, '3개 동시 생성');
-  if (fromQuery()) generate(false, 'QR에서 열림');
+  var hadQuery = fromQuery();
+  generate(false, hadQuery ? 'QR에서 열림' : '방금 만든 결과');
 
-  /* ── 상단 바 / 등장 효과 ───────────────────────────── */
+  /* ── 상단 바 · 섹션 표시 ─────────────────────────── */
   var bar = document.getElementById('topbar');
-  function onScroll() {
-    if (bar) bar.classList.toggle('is-stuck', window.scrollY > 8);
+  if (bar) {
+    var onScroll = function () { bar.classList.toggle('is-stuck', window.scrollY > 8); };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
   }
-  window.addEventListener('scroll', onScroll, { passive: true });
-  onScroll();
 
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.secnav a'));
+  if (navLinks.length) {
+    var sections = navLinks.map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); });
+    var ticking = false;
+    function updateNav() {
+      ticking = false;
+      var found = -1;
+      for (var i = 0; i < sections.length; i++) {
+        var s = sections[i];
+        if (!s) continue;
+        if (s.getBoundingClientRect().top - 130 <= 0) found = i;
+      }
+      navLinks.forEach(function (a, idx) { a.classList.toggle('is-on', idx === found); });
+    }
+    window.addEventListener('scroll', function () {
+      if (ticking) return;
+      ticking = true;
+      window.requestAnimationFrame(updateNav);
+    }, { passive: true });
+    updateNav();
+  }
+
+  /* ── 등장 효과 ───────────────────────────────────── */
   var items = document.querySelectorAll('.reveal');
   if ('IntersectionObserver' in window) {
     var io = new IntersectionObserver(function (entries) {
