@@ -176,6 +176,11 @@ section[id],div[id]{scroll-margin-top:84px}
 .chip.is-on{background:var(--ink);border-color:var(--ink);color:var(--paper)}
 
 .make-hint{margin-top:10px;font-size:11px;color:var(--muted);line-height:1.6}
+@media (max-width:640px){
+  .make-chips{flex-wrap:nowrap;overflow-x:auto;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding-bottom:2px}
+  .make-chips::-webkit-scrollbar{display:none}
+  .chip{flex:none}
+}
 @media (max-width:560px){
   .make-row{flex-direction:column}
   .make-btn{justify-content:center;padding:15px 16px}
