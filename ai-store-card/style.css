@@ -1190,7 +1190,8 @@ details p {
     border: 0;
     font-size: 1.02rem;
   }
-  tbody td {
+  tbody td,
+  tbody td + td {
     padding: 0 0 9px 0;
     border: 0;
     font-size: 0.94rem;
