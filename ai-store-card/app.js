@@ -463,6 +463,7 @@
     });
   });
 
+  /* COPY-BEGIN */
   /* ── 복사 (공개 페이지) ───────────────────────────── */
   if (el.copyBtn) {
     el.copyBtn.addEventListener('click', function () {
@@ -491,6 +492,7 @@
     });
   }
 
+  /* COPY-END */
   /* ── 업종 예시 ────────────────────────────────────── */
   var exCode = document.getElementById('exCode');
   var exTitle = document.getElementById('exTitle');
