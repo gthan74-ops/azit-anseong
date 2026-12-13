@@ -1664,3 +1664,12 @@ details p {
 }
 
 picture { display: block; }
+
+@media (prefers-color-scheme: dark) {
+  /* 어두운 화면에서 검은 기기 테두리가 배경에 묻히지 않게 */
+  .phone {
+    border-color: #4a463f;
+    background: #2c2926;
+    box-shadow: 0 40px 64px -48px #000000;
+  }
+}
