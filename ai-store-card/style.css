@@ -141,7 +141,7 @@ section[id],div[id]{scroll-margin-top:84px}
 
 @media (max-width:860px){
   .hero-in{grid-template-columns:1fr;align-items:start;gap:26px}
-  .hero-spec{display:grid;grid-template-columns:1fr 1fr;column-gap:22px}
+  .hero-spec{display:block}
 }
 
 /* generator */
