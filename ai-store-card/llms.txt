@@ -1,6 +1,6 @@
 # AI 가게 명함 (AI Store Card)
 
-> 홈페이지가 없는 소상공인을 위한 AI 홍보 플랫폼. 가게 이름과 특징 한 줄을 입력하면 AI가 손님에게 읽어 줄 공식 가게 명함이 1초 만에 만들어집니다 — 손님용 AI 답변 카드, 모바일 가게 명함과 현장 QR, AI 크롤러용 llms.txt·JSON-LD가 동시에. 사장님은 홈페이지를 만들거나 관리하지 않아도 됩니다.
+> 홈페이지가 없는 소상공인을 위한 AI 검색(GEO) 홍보 플랫폼. 손님은 이제 검색창 대신 ChatGPT·제미나이에게 가게를 묻고 답 하나를 받습니다. 가게 이름과 특징 한 줄을 입력하면 AI가 읽고 인용할 수 있는 공식 가게 명함이 1초 만에 만들어집니다 — 손님용 AI 답변 카드, 모바일 가게 명함과 현장 QR, llms.txt·JSON-LD가 동시에. 홈페이지도 광고비도 없이, 안성·공도 시범 운영.
 
 - 공식 사이트: https://gthan74-ops.github.io/azit-anseong/ai-store-card/
 - 왜 필요한가(AI 검색 트렌드·GEO·기존 SEO와의 차이): https://gthan74-ops.github.io/azit-anseong/ai-store-card/#why
