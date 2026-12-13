@@ -305,7 +305,6 @@ section[id],div[id]{scroll-margin-top:84px}
 
 .why .sec-head{margin-bottom:0}
 .why-step{display:grid;grid-template-columns:clamp(28px,5vw,72px) minmax(0,1fr);gap:clamp(12px,2.4vw,36px);padding:clamp(26px,3.4vw,40px) 0;border-top:1px solid var(--line)}
-.why-step:first-of-type{margin-top:clamp(26px,3.6vw,44px)}
 .why-num{font-family:var(--serif);font-size:clamp(20px,2.2vw,26px);color:var(--seal);line-height:1;letter-spacing:0;padding-top:2px}
 .why-body{min-width:0}
 .why-body h3{font-size:clamp(19px,2.1vw,25px);font-weight:600;letter-spacing:-.025em}
