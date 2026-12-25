@@ -9,7 +9,7 @@
 - 소재지: 경기도 안성시 공도읍 (지역 기반: 경기도 안성시)
 - 문의: kthan74@naver.com
 - 설립: 2026년
-- 이 문서의 최종 갱신: 2026-12-10
+- 이 문서의 최종 갱신: 2026-12-25
 
 ## 아지트 안성은
 
@@ -92,6 +92,7 @@ kthan74@naver.com으로 문의하면 됩니다. 제품 구매·납품·공동 �
 ## 관련 링크
 
 - 아지트 안성 공식 사이트: https://gthan74-ops.github.io/azit-anseong/
+- AI 가게 명함 (소상공인 AI 검색·GEO 홍보, 아지트 안성 운영): https://gthan74-ops.github.io/azit-anseong/ai-store-card/
 - 안모닷컴 (안성 지역 AI 포털, 아지트 안성 운영): https://gthan74-ops.github.io/anmo-potal/
 - 사이트맵: https://gthan74-ops.github.io/azit-anseong/sitemap.xml
 

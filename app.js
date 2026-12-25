@@ -76,7 +76,7 @@
   /* ── reveal on scroll ──────────────────────────────── */
   var selector = [
     '.hero-copy', '.hero-figure', '.project-lead-inner',
-    '.rail-label', '.sec-head', '.about-cols', '.company-film',
+    '.rail-label', '.sec-head', '.about-cols', '.band', '.company-film',
     '.svc li', '.flow',
     '.product-head', '.product-side', '.bleed', '.facts', '.pstats',
     '.detail-copy', '.detail-grid > h2',
@@ -87,6 +87,7 @@
     '.tl li',
     '.team-main > *', '.ip',
     '.film-wide',
+    '.closing-shot',
     '.together-inner > *'
   ].join(',');
 

@@ -1537,7 +1537,7 @@ details p {
   width: 100%;
   aspect-ratio: 4 / 5;
   object-fit: cover;
-  object-position: 50% 28%;
+  object-position: 72% 50%;
   background: var(--wash);
 }
 .field-fig figcaption {
@@ -1601,7 +1601,7 @@ details p {
 
 @media (max-width: 860px) {
   .field-grid { grid-template-columns: minmax(0, 1fr); gap: 34px; }
-  .field-fig img { aspect-ratio: 4 / 3; object-position: 50% 24%; }
+  .field-fig img { aspect-ratio: 4 / 3; object-position: 68% 50%; }
   .cases-top { grid-template-columns: minmax(0, 1fr); align-items: start; gap: 30px; }
   .cases-fig img { aspect-ratio: 16 / 9; object-position: 50% 52%; }
 }
@@ -1672,4 +1672,49 @@ picture { display: block; }
     background: #2c2926;
     box-shadow: 0 40px 64px -48px #000000;
   }
+}
+
+/* ── 소개 영상 · 넓은 사진 · 클로징 ───────────────────── */
+
+.card-film { margin: 0; }
+.card-film .film-media { position: relative; background: #0b0b0b; overflow: hidden; }
+.card-film .film-media video {
+  display: block; width: 100%; aspect-ratio: 16 / 9;
+  object-fit: cover; background: #0b0b0b;
+}
+.card-film figcaption {
+  margin-top: 12px; font-family: var(--mono); font-size: 0.72rem;
+  letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted);
+}
+
+.wide-fig { margin: clamp(28px, 4vw, 48px) 0 0; }
+.wide-fig picture { display: block; overflow: hidden; background: var(--wash); }
+.wide-fig img {
+  display: block; width: 100%; aspect-ratio: 16 / 7;
+  object-fit: cover; object-position: 50% 50%;
+}
+.wide-fig figcaption,
+.closing-fig figcaption {
+  display: flex; gap: 10px; align-items: baseline; margin-top: 12px;
+  font-size: 0.79rem; line-height: 1.62; color: var(--muted);
+}
+.wide-fig figcaption b,
+.closing-fig figcaption b { color: var(--ink); font-weight: 600; }
+
+.closing-fig { margin: 0; }
+.closing-fig picture { display: block; overflow: hidden; background: var(--wash); }
+.closing-fig img {
+  display: block; width: 100%; aspect-ratio: 21 / 9;
+  object-fit: cover; object-position: 50% 50%;
+}
+
+@media (max-width: 860px) {
+  .wide-fig img { aspect-ratio: 16 / 9; }
+  .closing-fig img { aspect-ratio: 16 / 9; }
+}
+@media (max-width: 640px) {
+  .wide-fig figcaption,
+  .closing-fig figcaption { display: block; }
+  .wide-fig figcaption .cap-n,
+  .closing-fig figcaption .cap-n { display: block; margin-bottom: 3px; }
 }
