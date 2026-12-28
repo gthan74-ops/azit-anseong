@@ -10,7 +10,7 @@
   - `style.css` — 디자인 (반응형)
   - `app.js` — 메뉴, 스크롤 등장 효과, 영상 재생 제어
   - `assets/` — 2026.12 AI 스튜디오 화보(웹 최적화 jpg+webp), 실제 시제품 사진 6컷(jar-spoon·lineup·cork-jar·stick-glass·stick-pair·bowl), 시식회 사진, 브랜드 이미지
-  - `assets/video/` — 영상 4편(H.264, faststart)과 포스터: 회사 소개 0:28 · 황금배소금 0:38 · 황금배소금 모두의 창업 소개영상 2:07 · AI 가게 명함 0:28
+  - `assets/video/` — 영상 5편(H.264, faststart)과 포스터: 회사 소개 0:28 · 황금배소금 0:38 · 황금배소금 캠핑 콘셉트 0:44 · 아지트 안성 소개영상 2:03(한국어 자막) · AI 가게 명함 0:28
   - `ai-store-card/` — AI 가게 명함 공개 페이지
 
 사진과 영상의 저작권은 아지트 안성에 있습니다.
