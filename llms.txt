@@ -70,6 +70,15 @@
 - 실제 시제품 사진(2026.11 촬영, 6컷): 유리병·나무 스푼, 코르크 미니 사각병, 도자기 종지, 스틱 낱개 포장, 스틱 포장 2종, 전체 라인업. 캡션에 '실제 시제품 사진 · 2026.11 촬영'으로 표기합니다.
 - 2026.12 스튜디오 화보와 식탁 활용 장면은 AI 생성 이미지이며, 각각 'AI 스튜디오 화보 · 2026.12', 'AI 활용 콘셉트 · 2026.12'로 표기합니다.
 
+## 영상
+
+공개 사이트 `10 영상`(https://gthan74-ops.github.io/azit-anseong/#films)에 영상 4편을 싣고 있습니다.
+
+- 회사 소개영상 (0:28, Film 01) — 아지트 안성이 지역과 함께 일하는 방식. 공개 사이트 `01 아지트 안성` 섹션: https://gthan74-ops.github.io/azit-anseong/assets/video/azit-anseong.mp4
+- 황금배소금 브랜드 영상 (0:38, Film 02) — '배가 들어, 맛이 배가 되다', 제품과 활용, 선물세트를 담은 여덟 장면: https://gthan74-ops.github.io/azit-anseong/assets/video/golden-pear-salt.mp4
+- 황금배소금 모두의 창업 프로젝트 소개영상 (2:07, Film 03) — 모두의 창업 2차 도전에서 정리한 황금배소금의 출발과 계획: https://gthan74-ops.github.io/azit-anseong/assets/video/golden-pear-salt-intro.mp4
+- AI 가게 명함 영상 (0:28, Film 04) — '손님은 이제, AI에게 묻습니다', 소상공인을 위한 GEO 홍보 플랫폼: https://gthan74-ops.github.io/azit-anseong/assets/video/ai-store-card.mp4
+
 ## 팀
 
 - 대표 · 제품과 브랜드: 한규태 (한경대학교 농촌공학과 졸업, 배합·표준 공정·브랜드 총괄)
