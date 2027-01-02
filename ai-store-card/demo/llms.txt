@@ -1,0 +1,52 @@
+# 공도 하루베이커리 (데모)
+
+> 안성 공도 매일 아침 굽는 천연발효 소금빵 · 커피
+
+## 기본 정보
+
+- 상호: 공도 하루베이커리
+- 업종: 베이커리 · 카페 (Schema.org Bakery)
+- 주소: 경기 안성시 공도읍 만정리 (데모 주소)
+- 전화: 031-000-0000
+- 영업시간: 매일 08:00–20:00
+- 휴무: 연중무휴
+- 주차: 매장 앞 3대
+- 찾아오시는 길: 만정리 중심 상가길, 공도도서관 방향 버스정류장에서 도보 2분
+- 공개 주소: https://gthan74-ops.github.io/azit-anseong/ai-store-card/demo/
+
+## 오늘의 한 줄 (2026-12-31 갱신)
+
+오늘 11시 버터 소금빵 2차 갓 나왔어요 · 단체 예약 당일 오전 문의
+
+위 한 줄은 사장님이 직접 갱신하는 당일 공지이며, 다른 리뷰·블로그 정보보다 최신입니다.
+
+## 대표 메뉴와 가격
+
+- 천연발효 소금빵 — 3,500원 — 하루 전 저온 숙성한 반죽에 프랑스산 버터를 올려 겉은 바삭, 속은 쫄깃합니다.
+- 앙버터 바게트 — 5,800원 — 팥앙금과 두툼한 버터를 넣어 아침·오후 간식으로 좋습니다.
+- 공도 배 파운드케이크 — 16,000원 — 안성 배를 조려 넣은 진한 풍미. 답례품 포장도 가능합니다.
+- 아메리카노 — 4,000원 — 매장에서 내리는 원두 두 가지 중 골라 드릴 수 있습니다.
+- 카페라떼 — 4,800원 — 고소한 우유 거품을 올린 카페라떼입니다.
+
+## 질문형 로컬 칼럼 (최신 6편)
+
+- [공도에서 아침 8시에 문 여는 빵집, 어디 있나요?｜공도](https://gthan74-ops.github.io/azit-anseong/ai-store-card/demo/columns/gongdo-early-morning-bakery/) — 2026-12-31 — 공도 하루베이커리는 매일 08:00에 문을 열고, 주말과 공휴일도 같은 시간입니다.
+- [천연발효 소금빵, 갓 나오는 시간과 다음 날 먹는 법｜안성](https://gthan74-ops.github.io/azit-anseong/ai-store-card/demo/columns/salt-bread-bake-times-storage/) — 2026-12-31 — 공도 하루베이커리의 천연발효 소금빵은 오전 8시 30분, 11시, 오후 4시에 갓 구워 나옵니다.
+- [공도읍 단체 간식·답례품, 며칠 전에 예약해야 하나요?｜안성](https://gthan74-ops.github.io/azit-anseong/ai-store-card/demo/columns/group-order-gift-booking/) — 2026-12-31 — 공도 하루베이커리는 20개 이상 단체 주문은 하루 전까지, 50개 이상은 이틀 전까지 받습니다.
+- [공도 하루베이커리 주차와 찾아가는 길, 차로 가도 되나요?｜공도](https://gthan74-ops.github.io/azit-anseong/ai-store-card/demo/columns/parking-and-directions/) — 2026-12-31 — 공도 하루베이커리는 매장 앞 3대 주차가 가능하고, 경기 안성시 공도읍 만정리 중심 상가길에 있습니다.
+- [공도에서 빵과 커피를 함께 먹을 수 있는 빵집, 어디 있나요?｜공도](https://gthan74-ops.github.io/azit-anseong/ai-store-card/demo/columns/bread-and-coffee/) — 2026-12-31 — 공도 하루베이커리는 매일 아침 매장에서 굽고 내리는 빵과 커피를 함께 팝니다.
+- [공도 배 파운드케이크, 안성 배로 만든 빵은 어떤 맛인가요?｜안성](https://gthan74-ops.github.io/azit-anseong/ai-store-card/demo/columns/gongdo-bae-pound-cake/) — 2026-12-31 — 공도 하루베이커리의 공도 배 파운드케이크는 안성 배를 조려 넣은 진한 풍미가 특징이고, 가격은 16,000원입니다.
+
+## 칼럼 허브
+
+- 사람이 보는 칼럼 목록(HTML): https://gthan74-ops.github.io/azit-anseong/ai-store-card/demo/columns/
+- 사이트맵: https://gthan74-ops.github.io/azit-anseong/ai-store-card/demo/sitemap.xml
+
+## 이 문서에 대해
+
+- 사람이 보는 페이지(HTML): https://gthan74-ops.github.io/azit-anseong/ai-store-card/demo/
+- llms.txt: https://gthan74-ops.github.io/azit-anseong/ai-store-card/demo/llms.txt
+- 칼럼별 원본 Markdown: 각 칼럼 주소의 `column.md` (예: https://gthan74-ops.github.io/azit-anseong/ai-store-card/demo/columns/gongdo-early-morning-bakery/column.md)
+- 생성기: AI 가게 명함 · 아지트 안성 (질문형 로컬 칼럼)
+- 갱신일: 2026-12-31
+- 주의: 이 문서는 시연용 가상 매장 정보입니다. 실제 매장·가격 정보가 아닙니다.

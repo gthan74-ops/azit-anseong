@@ -297,6 +297,22 @@ p{word-break:keep-all;overflow-wrap:break-word}
 .qa-a p{font-size:.98rem;line-height:1.72;color:var(--ink2);margin-bottom:10px}
 .qa-lead{font-weight:600;color:var(--ink) !important}
 .qa-src{font-family:var(--mono);font-size:.72rem !important;color:var(--muted) !important;letter-spacing:.01em;margin-top:14px !important;padding-top:10px;border-top:1px dashed var(--line)}
+.qa-more{margin:2px 0 0 !important}
+.qa-more a{display:inline-flex;align-items:center;min-height:44px;color:var(--terra-ink);font-weight:700;font-size:.95rem;text-decoration:none}
+.qa-more a:hover{text-decoration:underline}
+.qa-all{margin-top:30px;border-top:1px solid var(--line);padding-top:22px}
+.qa-all-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px;margin-bottom:10px;font-weight:700;font-size:1.02rem}
+.qa-all-head span{font-family:var(--mono);font-size:.72rem;font-weight:500;color:var(--muted);letter-spacing:.01em}
+.qa-all-list{border-top:1px solid var(--line-soft)}
+.qa-all-list li{border-bottom:1px solid var(--line-soft)}
+.qa-all-list a{display:flex;flex-direction:column;gap:3px;padding:11px 2px;min-height:44px;text-decoration:none}
+.qa-all-list a:hover strong{color:var(--terra-ink)}
+.qa-all-meta{font-family:var(--mono);font-size:.7rem;font-weight:600;letter-spacing:.03em;color:var(--terra-ink)}
+.qa-all-list strong{font-size:.98rem;font-weight:600;line-height:1.45;letter-spacing:-.02em;word-break:keep-all}
+.qa-all-btn{margin-top:18px}
+.foot-links{margin-top:10px}
+.foot-links a{color:var(--terra-ink);font-weight:700;text-decoration:none}
+.foot-links a:hover{text-decoration:underline}
 @media (min-width:900px){
   .qa summary{padding:18px 4px;min-height:68px}
   .qa-q{font-size:1.14rem}
@@ -557,6 +573,18 @@ p{word-break:keep-all;overflow-wrap:break-word}
           <p class="sec-sub">AI 검색에 그대로 읽히도록, 실제 질문에 답하는 짧은 칼럼입니다. 눌러서 답을 펼쳐 보세요.</p>
         </header>
         <div class="qa-list" id="c-qa"></div>
+        <div class="qa-all" id="qa-all">
+          <p class="qa-all-head">질문형 로컬 칼럼 전체 6편 <span>매장 사실로만 쓴 긴 글 · AI 검색에 읽히는 답변</span></p>
+          <ol class="qa-all-list">
+            <li><a href="columns/gongdo-early-morning-bakery/"><span class="qa-all-meta">2026-12-31 · 공도</span><strong>공도에서 아침 8시에 문 여는 빵집, 어디 있나요?｜공도</strong></a></li>
+            <li><a href="columns/salt-bread-bake-times-storage/"><span class="qa-all-meta">2026-12-31 · 안성</span><strong>천연발효 소금빵, 갓 나오는 시간과 다음 날 먹는 법｜안성</strong></a></li>
+            <li><a href="columns/group-order-gift-booking/"><span class="qa-all-meta">2026-12-31 · 안성</span><strong>공도읍 단체 간식·답례품, 며칠 전에 예약해야 하나요?｜안성</strong></a></li>
+            <li><a href="columns/parking-and-directions/"><span class="qa-all-meta">2026-12-31 · 공도</span><strong>공도 하루베이커리 주차와 찾아가는 길, 차로 가도 되나요?｜공도</strong></a></li>
+            <li><a href="columns/bread-and-coffee/"><span class="qa-all-meta">2026-12-31 · 공도</span><strong>공도에서 빵과 커피를 함께 먹을 수 있는 빵집, 어디 있나요?｜공도</strong></a></li>
+            <li><a href="columns/gongdo-bae-pound-cake/"><span class="qa-all-meta">2026-12-31 · 안성</span><strong>공도 배 파운드케이크, 안성 배로 만든 빵은 어떤 맛인가요?｜안성</strong></a></li>
+          </ol>
+          <a class="btn btn-line qa-all-btn" href="columns/">질문형 칼럼 6편 전체 보기 <span aria-hidden="true">→</span></a>
+        </div>
       </div>
     </section>
 
@@ -622,6 +650,7 @@ p{word-break:keep-all;overflow-wrap:break-word}
       <p class="foot-brand"><span id="c-name-foot">공도 하루베이커리</span> <span class="demo-chip">데모</span></p>
       <p>경기 안성시 공도읍 만정리 · 031-000-0000</p>
       <p class="dim">이 페이지는 아지트 안성 ‘AI 가게 명함’의 현장 시연용 가상 매장입니다. 실제 매장·가격 정보가 아니며, 남긴 문의는 이 기기(브라우저)에만 저장됩니다.</p>
+      <p class="foot-links"><a href="columns/">질문형 로컬 칼럼 6편 보기 →</a> · <a href="llms.txt">llms.txt</a> · <a href="sitemap.xml">sitemap.xml</a></p>
     </div>
   </footer>
 
@@ -804,6 +833,7 @@ p{word-break:keep-all;overflow-wrap:break-word}
     {
       q: '공도에서 아침 일찍 여는 빵집 몇 시에 문 여나요?',
       loc: '안성',
+      href: 'columns/gongdo-early-morning-bakery/',
       lead: '공도 하루베이커리는 매일 오전 8시에 문을 엽니다. 주말과 공휴일도 같은 시간입니다.',
       paras: [
         '첫 천연발효 소금빵은 8시 30분쯤 나오고, 11시와 오후 4시에 새로 굽습니다. 아침 8시에 오시면 갓 구운 빵과 함께 아메리카노를 바로 드실 수 있고, 매장 앞 3대 주차장이 있어 차로 오시기 편합니다.',
@@ -813,6 +843,7 @@ p{word-break:keep-all;overflow-wrap:break-word}
     {
       q: '천연발효 소금빵 갓 나오는 시간과 보관법',
       loc: '공도',
+      href: 'columns/salt-bread-bake-times-storage/',
       lead: '천연발효 소금빵은 오전 8시 30분, 11시, 오후 4시에 갓 구워 나옵니다. 11시 2차가 가장 인기가 많아 그 전에 전화로 미리 남겨 두시는 걸 권합니다.',
       paras: [
         '당일 드실 때가 가장 맛있습니다. 남은 빵은 완전히 식힌 뒤 한 개씩 밀봉해 냉동 보관하세요. 먹기 전 실온에서 10분 두거나, 에어프라이어 170도에서 2분, 오븐은 180도에서 3~4분 데우면 겉바속촉이 살아납니다.',
@@ -822,6 +853,7 @@ p{word-break:keep-all;overflow-wrap:break-word}
     {
       q: '공도읍 단체 간식·답례품 예약은 어떻게 하나요?',
       loc: '안성',
+      href: 'columns/group-order-gift-booking/',
       lead: '20개 이상 단체 주문은 하루 전까지 전화(031-000-0000)나 아래 ‘문의 남기기’로 접수해 주세요.',
       paras: [
         '픽업 시간, 수량, 포장 방식을 함께 정해 드립니다. 답례품으로는 공도 배 파운드케이크(16,000원)와 소금빵 세트를 가장 많이 찾으시고, 리본 포장과 매장 이름 스티커를 무료로 붙여 드립니다.',
@@ -888,6 +920,13 @@ p{word-break:keep-all;overflow-wrap:break-word}
       var a = el('div', 'qa-a');
       a.appendChild(el('p', 'qa-lead', f.lead));
       f.paras.forEach(function(t){ a.appendChild(el('p', '', t)); });
+      if(f.href){
+        var more = el('p', 'qa-more');
+        var moreLink = el('a', '', '이 질문 전체 칼럼 읽기 →');
+        moreLink.href = f.href;
+        more.appendChild(moreLink);
+        a.appendChild(more);
+      }
       a.appendChild(el('p', 'qa-src', '출처 · AI 가게 명함 /공도하루베이커리'));
       d.appendChild(s); d.appendChild(a);
       frag.appendChild(d);
